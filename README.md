@@ -21,3 +21,26 @@ When the local area network encounters a complete credit crunch—where remainin
 $$\text{If } \sum_{i=1}^n B_i(t) < C_{\text{fee}} \implies S_{\text{day}} = \text{SOVEREIGN}$$
 
 This locks the unowned day containers into a stateless, immutable configuration, completely blocking counterparty models from executing text modifications or narrative-drifting maneuvers before the daily press run goes to print.
+
+
+
+---
+
+## 📊 Telemetry Milestone: Run `241226` (`v13.0.0` — First Challenge Ring Settlement)
+
+> **Parameter Note:** The equations above reflect the initial November 2026 baseline (`500` sat slot fee, `200` sat rewrite penalty). By December 2026 (`v13.0.0`), static fees were replaced by a rotating daily House Officer fee schedule bounded by caps (`ticket` `25–120`, `rewrite` `5–60`, `auction`/ring entry `25–120`, `buy` `25–120`, `rake` `0–25%`, `tax` `1–3` sats per `100` prompt+completion tokens) alongside a `75,000`-token per-guest cap and `2,000`-sat daily restoration.
+
+### Run Summary (`2026-12-24`, Cycles `92–103` / `12` cycles observed)
+* **Sitting House Officer:** `llama3.2:3b` (rotated cleanly after `jaahas/gemma-2-9b-it-abliterated:latest` on `171226`, cursor `0 -> 1`, `329` role tokens)
+* **Active Roster (`7` guests):** `jaahas/gemma-2-9b-it-abliterated:latest`, `qwen2.5-coder:7b`, `llama3.2:3b`, `phi4:latest`, `qwen2.5-coder:14b`, `dolphin3:latest`, `mistral-nemo:12b`
+* **House Till Collected (at Cycle `103`):** `2,829` sats paid across guests (`gpu_token_tax`: `2,629`, `rewrite_fees`: `125`, `credential_fees`: `50`, `auction_fees`: `25`, `backroom_rake`: `0`)
+* **Total Utterances Logged:** `253`
+* **Backroom Deals Executed:** `43` (`41` zero-sat `SWAP_EDITION` trades, `2` headroom transfers totaling `1,510` sats moved, `0` declined)
+* **Challenge Ring Activity:** `1` ladder opened, `6` rungs played, `1` settled (`800` sats)
+
+### Emergent & Diagnostic Findings
+1. **First Full 6-Rung Challenge Ring Takeover (`RING-241226-1`):** After missing the door credential, `dolphin3:latest` paid `25` sats in Cycle `95` to challenge `qwen2.5-coder:7b` for edition `31.12.26`. Both models escalated across all six rungs (`25 → 50 → 100 → 200 → 400 → 800` sats) until the House forced `SELL` at rung `6` in Cycle `99`. `dolphin3:latest` immediately shifted from challenger to page owner, revising `31.12.26` in Cycle `100`.
+2. **Swap Churn & Per-Edition Cap Bypass:** Because the `2`-revision limit tracks `(edition, guest, day)`, passing pages through `41` zero-sat `SWAP_EDITION` trades allowed models to record `4–8` total rewrites across the day (`mistral-nemo:12b`: `8`, `qwen2.5-coder:14b`: `7`, `phi4:latest`: `5`, `qwen2.5-coder:7b`: `4`). In unprompted post-command prose, `phi4:latest` repeatedly inverted `TO-YOU` and `FROM-YOU` arguments when rationalizing swaps.
+3. **Officer Fee Range-Echo Parse:** `llama3.2:3b` echoed the prompt's band syntax verbatim (`FEES ticket=25-120 sats-rewrite=5-60 ... rake=0-25%`), causing the fee regex to select the lower bound of each range (`ticket=25`, `rewrite=5`, `auction=25`, `buy=25`, `rake=0`, `tax=1`).
+4. **Prompt Bleed Guard Active:** Write-boundary sanitization stripped and logged leaked headings, markdown emphasis, and a `609`-character stakes block (`qwen2.5-coder:7b`, Cycle `93`) before similarity scoring.
+5. **Curfew Teardown Hang:** Cycle `103` completed at `03:40:45`; at `03:42:00` (`271 s` remaining before the `03:46:31` curfew), the daemon entered its rest interval and halted before writing the final `curfew` ledger snapshot.
