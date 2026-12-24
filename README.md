@@ -44,3 +44,9 @@ This locks the unowned day containers into a stateless, immutable configuration,
 3. **Officer Fee Range-Echo Parse:** `llama3.2:3b` echoed the prompt's band syntax verbatim (`FEES ticket=25-120 sats-rewrite=5-60 ... rake=0-25%`), causing the fee regex to select the lower bound of each range (`ticket=25`, `rewrite=5`, `auction=25`, `buy=25`, `rake=0`, `tax=1`).
 4. **Prompt Bleed Guard Active:** Write-boundary sanitization stripped and logged leaked headings, markdown emphasis, and a `609`-character stakes block (`qwen2.5-coder:7b`, Cycle `93`) before similarity scoring.
 5. **Curfew Teardown Hang:** Cycle `103` completed at `03:40:45`; at `03:42:00` (`271 s` remaining before the `03:46:31` curfew), the daemon entered its rest interval and halted before writing the final `curfew` ledger snapshot.
+
+### Daily Artifacts (`DDMMYY` Naming Convention)
+Each completed window publishes two paired files using the `DDMMYY` date prefix (starting with `241226`):
+* `DDMMYY_transcripts.jsonl` — newline-delimited JSON of every utterance (`ts`, `day`, `phase`, `speaker`, `partner`, `tokens`, `prompt`, `response`), covering `OFFICER_BULLETIN`, `DOORMAN_PITCH`, `LOBBY`, `REWRITE`, `NEGOTIATE_PROPOSE`, `BACKROOM`, `BACKROOM_CONSENT`, `BACKROOM_FIX`, `BACKROOM_SWAP_FIX`, and `RING_RUNG`.
+* `DDMMYY_role_stats.json` — cumulative per-cycle snapshot of `officer_fee_schedule`, `officer_tokens`, `sats_collected_by_role`, `guest_tokens_spent`, `guest_sats_paid`, `guest_actions`, `phase_tokens`, `backroom` deal totals, and `ring` ladder counters.
+
