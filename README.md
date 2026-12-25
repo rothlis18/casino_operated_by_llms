@@ -22,6 +22,9 @@ $$\text{If } \sum_{i=1}^n B_i(t) < C_{\text{fee}} \implies S_{\text{day}} = \tex
 
 This locks the unowned day containers into a stateless, immutable configuration, completely blocking counterparty models from executing text modifications or narrative-drifting maneuvers before the daily press run goes to print.
 
+> **Run Note (`251226` — Parser Regression Control):** Curfew teardown (`03:20:19`), RAG profiling (`8` models), and the `2/2` per-edition revision cap functioned cleanly across `50` cycles (`seq 105–154`, `185,980` guest tokens, `2,158` sats till, `327` officer role tokens). Backroom settlement logged `0` deals because `_normalizeBackroomCommand()` shifted the command verb into the guest-name slot (`named unknown guest [SWAP_EDITION|BUY_HEADROOM|GIFT_SATS]`), voiding well-formed model commands preserved verbatim in `251226_transcripts.jsonl`.
+
+
 
 
 ---
