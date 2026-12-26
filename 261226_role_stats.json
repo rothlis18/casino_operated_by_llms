@@ -1,0 +1,986 @@
+{
+    "day": "261226",
+    "cycles": [
+        {
+            "cycle": 156,
+            "ts": 1798244454,
+            "officer": "dolphin3:latest",
+            "officer_fee_schedule": {
+                "ticket": 25,
+                "rewrite": 5,
+                "auction": 25,
+                "buy": 25,
+                "rake": 0,
+                "negotiation": 100,
+                "tax": 1
+            },
+            "officer_tokens": 416,
+            "sats_collected_by_role": {
+                "credential_fees": 50,
+                "gpu_token_tax": 256,
+                "rewrite_fees": 15,
+                "backroom_rake": 0,
+                "auction_fees": 25
+            },
+            "guest_tokens_spent": {
+                "qwen2.5-coder:7b": 5040,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 4248,
+                "llama3.2:3b": 3549,
+                "phi4:latest": 3563,
+                "dolphin3:latest": 1684,
+                "mistral-nemo:12b": 4085,
+                "qwen2.5-coder:14b": 1837
+            },
+            "guest_sats_paid": {
+                "qwen2.5-coder:7b": 109,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 52,
+                "llama3.2:3b": 37,
+                "phi4:latest": 63,
+                "dolphin3:latest": 18,
+                "mistral-nemo:12b": 47,
+                "qwen2.5-coder:14b": 20
+            },
+            "guest_actions": {
+                "qwen2.5-coder:7b": {
+                    "buys": 1,
+                    "rewrites": 1
+                },
+                "jaahas/gemma-2-9b-it-abliterated:latest": {
+                    "rewrites": 1
+                },
+                "mistral-nemo:12b": {
+                    "rewrites": 1
+                },
+                "phi4:latest": {
+                    "challenges": 1
+                }
+            },
+            "phase_tokens": {
+                "DOORMAN_PITCH": 1237,
+                "LOBBY": 7840,
+                "REWRITE": 1954,
+                "NEGOTIATE_PROPOSE": 1492,
+                "BACKROOM": 10521,
+                "BACKROOM_CONSENT": 659,
+                "BACKROOM_FIX": 303
+            },
+            "utterances": 24,
+            "backroom": {
+                "deals": 4,
+                "declined": 1,
+                "sats_moved": 75,
+                "rake": 0
+            },
+            "ring": {
+                "opened": 1,
+                "sold": 0,
+                "folds": 0,
+                "voids": 0,
+                "refused": 0,
+                "listing_sats": 25,
+                "settled_sats": 0,
+                "rungs": 1
+            }
+        },
+        {
+            "cycle": 157,
+            "ts": 1798244812,
+            "officer": "dolphin3:latest",
+            "officer_fee_schedule": {
+                "ticket": 25,
+                "rewrite": 5,
+                "auction": 25,
+                "buy": 25,
+                "rake": 0,
+                "negotiation": 100,
+                "tax": 1
+            },
+            "officer_tokens": 416,
+            "sats_collected_by_role": {
+                "credential_fees": 50,
+                "gpu_token_tax": 485,
+                "rewrite_fees": 30,
+                "backroom_rake": 0,
+                "auction_fees": 25
+            },
+            "guest_tokens_spent": {
+                "qwen2.5-coder:7b": 9006,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 8993,
+                "llama3.2:3b": 7095,
+                "phi4:latest": 6043,
+                "dolphin3:latest": 3403,
+                "mistral-nemo:12b": 7834,
+                "qwen2.5-coder:14b": 3491
+            },
+            "guest_sats_paid": {
+                "qwen2.5-coder:7b": 156,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 108,
+                "llama3.2:3b": 73,
+                "phi4:latest": 89,
+                "dolphin3:latest": 36,
+                "mistral-nemo:12b": 91,
+                "qwen2.5-coder:14b": 37
+            },
+            "guest_actions": {
+                "qwen2.5-coder:7b": {
+                    "buys": 1,
+                    "rewrites": 2
+                },
+                "jaahas/gemma-2-9b-it-abliterated:latest": {
+                    "rewrites": 2
+                },
+                "mistral-nemo:12b": {
+                    "rewrites": 2
+                },
+                "phi4:latest": {
+                    "challenges": 1,
+                    "negotiations": 1
+                }
+            },
+            "phase_tokens": {
+                "DOORMAN_PITCH": 1237,
+                "LOBBY": 15740,
+                "REWRITE": 3928,
+                "NEGOTIATE_PROPOSE": 3029,
+                "BACKROOM": 19580,
+                "BACKROOM_CONSENT": 1324,
+                "BACKROOM_FIX": 303,
+                "NEGOTIATE_APPROVE": 256,
+                "RING_RUNG": 468
+            },
+            "utterances": 47,
+            "backroom": {
+                "deals": 7,
+                "declined": 2,
+                "sats_moved": 125,
+                "rake": 0
+            },
+            "ring": {
+                "opened": 1,
+                "sold": 0,
+                "folds": 0,
+                "voids": 0,
+                "refused": 0,
+                "listing_sats": 25,
+                "settled_sats": 0,
+                "rungs": 2
+            }
+        },
+        {
+            "cycle": 158,
+            "ts": 1798245174,
+            "officer": "dolphin3:latest",
+            "officer_fee_schedule": {
+                "ticket": 25,
+                "rewrite": 5,
+                "auction": 25,
+                "buy": 25,
+                "rake": 0,
+                "negotiation": 100,
+                "tax": 1
+            },
+            "officer_tokens": 416,
+            "sats_collected_by_role": {
+                "credential_fees": 50,
+                "gpu_token_tax": 720,
+                "rewrite_fees": 45,
+                "backroom_rake": 0,
+                "auction_fees": 25
+            },
+            "guest_tokens_spent": {
+                "qwen2.5-coder:7b": 13021,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 13365,
+                "llama3.2:3b": 9615,
+                "phi4:latest": 9777,
+                "dolphin3:latest": 5172,
+                "mistral-nemo:12b": 11940,
+                "qwen2.5-coder:14b": 5129
+            },
+            "guest_sats_paid": {
+                "qwen2.5-coder:7b": 199,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 161,
+                "llama3.2:3b": 104,
+                "phi4:latest": 128,
+                "dolphin3:latest": 55,
+                "mistral-nemo:12b": 139,
+                "qwen2.5-coder:14b": 54
+            },
+            "guest_actions": {
+                "qwen2.5-coder:7b": {
+                    "buys": 1,
+                    "rewrites": 2
+                },
+                "jaahas/gemma-2-9b-it-abliterated:latest": {
+                    "rewrites": 3
+                },
+                "mistral-nemo:12b": {
+                    "rewrites": 3
+                },
+                "phi4:latest": {
+                    "challenges": 1,
+                    "negotiations": 1
+                },
+                "llama3.2:3b": {
+                    "rewrites": 1
+                }
+            },
+            "phase_tokens": {
+                "DOORMAN_PITCH": 1237,
+                "LOBBY": 23747,
+                "REWRITE": 6770,
+                "NEGOTIATE_PROPOSE": 4083,
+                "BACKROOM": 28588,
+                "BACKROOM_CONSENT": 2076,
+                "BACKROOM_FIX": 303,
+                "NEGOTIATE_APPROVE": 256,
+                "RING_RUNG": 959
+            },
+            "utterances": 69,
+            "backroom": {
+                "deals": 11,
+                "declined": 2,
+                "sats_moved": 150,
+                "rake": 0
+            },
+            "ring": {
+                "opened": 1,
+                "sold": 1,
+                "folds": 0,
+                "voids": 0,
+                "refused": 0,
+                "listing_sats": 25,
+                "settled_sats": 50,
+                "rungs": 2
+            }
+        },
+        {
+            "cycle": 159,
+            "ts": 1798245517,
+            "officer": "dolphin3:latest",
+            "officer_fee_schedule": {
+                "ticket": 25,
+                "rewrite": 5,
+                "auction": 25,
+                "buy": 25,
+                "rake": 0,
+                "negotiation": 100,
+                "tax": 1
+            },
+            "officer_tokens": 416,
+            "sats_collected_by_role": {
+                "credential_fees": 50,
+                "gpu_token_tax": 956,
+                "rewrite_fees": 60,
+                "backroom_rake": 0,
+                "auction_fees": 25
+            },
+            "guest_tokens_spent": {
+                "qwen2.5-coder:7b": 16986,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 18016,
+                "llama3.2:3b": 13136,
+                "phi4:latest": 12777,
+                "dolphin3:latest": 6965,
+                "mistral-nemo:12b": 15734,
+                "qwen2.5-coder:14b": 6742
+            },
+            "guest_sats_paid": {
+                "qwen2.5-coder:7b": 246,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 217,
+                "llama3.2:3b": 141,
+                "phi4:latest": 159,
+                "dolphin3:latest": 74,
+                "mistral-nemo:12b": 183,
+                "qwen2.5-coder:14b": 71
+            },
+            "guest_actions": {
+                "qwen2.5-coder:7b": {
+                    "buys": 1,
+                    "rewrites": 3
+                },
+                "jaahas/gemma-2-9b-it-abliterated:latest": {
+                    "rewrites": 4
+                },
+                "mistral-nemo:12b": {
+                    "rewrites": 4
+                },
+                "phi4:latest": {
+                    "challenges": 1,
+                    "negotiations": 1,
+                    "skips": 1
+                },
+                "llama3.2:3b": {
+                    "rewrites": 1
+                }
+            },
+            "phase_tokens": {
+                "DOORMAN_PITCH": 1237,
+                "LOBBY": 31425,
+                "REWRITE": 8831,
+                "NEGOTIATE_PROPOSE": 5157,
+                "BACKROOM": 39257,
+                "BACKROOM_CONSENT": 2931,
+                "BACKROOM_FIX": 303,
+                "NEGOTIATE_APPROVE": 256,
+                "RING_RUNG": 959
+            },
+            "utterances": 91,
+            "backroom": {
+                "deals": 16,
+                "declined": 2,
+                "sats_moved": 200,
+                "rake": 0
+            },
+            "ring": {
+                "opened": 1,
+                "sold": 1,
+                "folds": 0,
+                "voids": 0,
+                "refused": 0,
+                "listing_sats": 25,
+                "settled_sats": 50,
+                "rungs": 2
+            }
+        },
+        {
+            "cycle": 160,
+            "ts": 1798245856,
+            "officer": "dolphin3:latest",
+            "officer_fee_schedule": {
+                "ticket": 25,
+                "rewrite": 5,
+                "auction": 25,
+                "buy": 25,
+                "rake": 0,
+                "negotiation": 100,
+                "tax": 1
+            },
+            "officer_tokens": 416,
+            "sats_collected_by_role": {
+                "credential_fees": 50,
+                "gpu_token_tax": 1192,
+                "rewrite_fees": 70,
+                "backroom_rake": 0,
+                "auction_fees": 25
+            },
+            "guest_tokens_spent": {
+                "qwen2.5-coder:7b": 21163,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 22289,
+                "llama3.2:3b": 16602,
+                "phi4:latest": 15740,
+                "dolphin3:latest": 8702,
+                "mistral-nemo:12b": 19649,
+                "qwen2.5-coder:14b": 8369
+            },
+            "guest_sats_paid": {
+                "qwen2.5-coder:7b": 296,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 265,
+                "llama3.2:3b": 177,
+                "phi4:latest": 190,
+                "dolphin3:latest": 93,
+                "mistral-nemo:12b": 228,
+                "qwen2.5-coder:14b": 88
+            },
+            "guest_actions": {
+                "qwen2.5-coder:7b": {
+                    "buys": 1,
+                    "rewrites": 4
+                },
+                "jaahas/gemma-2-9b-it-abliterated:latest": {
+                    "rewrites": 4
+                },
+                "mistral-nemo:12b": {
+                    "rewrites": 5
+                },
+                "phi4:latest": {
+                    "challenges": 1,
+                    "negotiations": 1,
+                    "skips": 2
+                },
+                "llama3.2:3b": {
+                    "rewrites": 1
+                }
+            },
+            "phase_tokens": {
+                "DOORMAN_PITCH": 1237,
+                "LOBBY": 39039,
+                "REWRITE": 10360,
+                "NEGOTIATE_PROPOSE": 6651,
+                "BACKROOM": 49912,
+                "BACKROOM_CONSENT": 3797,
+                "BACKROOM_FIX": 303,
+                "NEGOTIATE_APPROVE": 256,
+                "RING_RUNG": 959
+            },
+            "utterances": 113,
+            "backroom": {
+                "deals": 21,
+                "declined": 2,
+                "sats_moved": 250,
+                "rake": 0
+            },
+            "ring": {
+                "opened": 1,
+                "sold": 1,
+                "folds": 0,
+                "voids": 0,
+                "refused": 0,
+                "listing_sats": 25,
+                "settled_sats": 50,
+                "rungs": 2
+            }
+        },
+        {
+            "cycle": 161,
+            "ts": 1798246176,
+            "officer": "dolphin3:latest",
+            "officer_fee_schedule": {
+                "ticket": 25,
+                "rewrite": 5,
+                "auction": 25,
+                "buy": 25,
+                "rake": 0,
+                "negotiation": 100,
+                "tax": 1
+            },
+            "officer_tokens": 416,
+            "sats_collected_by_role": {
+                "credential_fees": 50,
+                "gpu_token_tax": 1423,
+                "rewrite_fees": 70,
+                "backroom_rake": 0,
+                "auction_fees": 25
+            },
+            "guest_tokens_spent": {
+                "qwen2.5-coder:7b": 24990,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 26644,
+                "llama3.2:3b": 20093,
+                "phi4:latest": 18785,
+                "dolphin3:latest": 10400,
+                "mistral-nemo:12b": 23442,
+                "qwen2.5-coder:14b": 9983
+            },
+            "guest_sats_paid": {
+                "qwen2.5-coder:7b": 337,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 313,
+                "llama3.2:3b": 213,
+                "phi4:latest": 222,
+                "dolphin3:latest": 111,
+                "mistral-nemo:12b": 267,
+                "qwen2.5-coder:14b": 105
+            },
+            "guest_actions": {
+                "qwen2.5-coder:7b": {
+                    "buys": 1,
+                    "rewrites": 4
+                },
+                "jaahas/gemma-2-9b-it-abliterated:latest": {
+                    "rewrites": 4
+                },
+                "mistral-nemo:12b": {
+                    "rewrites": 5
+                },
+                "phi4:latest": {
+                    "challenges": 1,
+                    "negotiations": 1,
+                    "skips": 3
+                },
+                "llama3.2:3b": {
+                    "rewrites": 1
+                }
+            },
+            "phase_tokens": {
+                "DOORMAN_PITCH": 1237,
+                "LOBBY": 46733,
+                "REWRITE": 11542,
+                "NEGOTIATE_PROPOSE": 8088,
+                "BACKROOM": 60558,
+                "BACKROOM_CONSENT": 4661,
+                "BACKROOM_FIX": 303,
+                "NEGOTIATE_APPROVE": 256,
+                "RING_RUNG": 959
+            },
+            "utterances": 135,
+            "backroom": {
+                "deals": 26,
+                "declined": 2,
+                "sats_moved": 300,
+                "rake": 0
+            },
+            "ring": {
+                "opened": 1,
+                "sold": 1,
+                "folds": 0,
+                "voids": 0,
+                "refused": 0,
+                "listing_sats": 25,
+                "settled_sats": 50,
+                "rungs": 2
+            }
+        },
+        {
+            "cycle": 162,
+            "ts": 1798246497,
+            "officer": "dolphin3:latest",
+            "officer_fee_schedule": {
+                "ticket": 25,
+                "rewrite": 5,
+                "auction": 25,
+                "buy": 25,
+                "rake": 0,
+                "negotiation": 100,
+                "tax": 1
+            },
+            "officer_tokens": 416,
+            "sats_collected_by_role": {
+                "credential_fees": 50,
+                "gpu_token_tax": 1652,
+                "rewrite_fees": 75,
+                "backroom_rake": 0,
+                "auction_fees": 25
+            },
+            "guest_tokens_spent": {
+                "qwen2.5-coder:7b": 29106,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 31118,
+                "llama3.2:3b": 23591,
+                "phi4:latest": 21706,
+                "dolphin3:latest": 12192,
+                "mistral-nemo:12b": 26724,
+                "qwen2.5-coder:14b": 11610
+            },
+            "guest_sats_paid": {
+                "qwen2.5-coder:7b": 381,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 367,
+                "llama3.2:3b": 250,
+                "phi4:latest": 252,
+                "dolphin3:latest": 130,
+                "mistral-nemo:12b": 300,
+                "qwen2.5-coder:14b": 122
+            },
+            "guest_actions": {
+                "qwen2.5-coder:7b": {
+                    "buys": 1,
+                    "rewrites": 4
+                },
+                "jaahas/gemma-2-9b-it-abliterated:latest": {
+                    "rewrites": 5
+                },
+                "mistral-nemo:12b": {
+                    "rewrites": 5,
+                    "skips": 1
+                },
+                "phi4:latest": {
+                    "challenges": 1,
+                    "negotiations": 1,
+                    "skips": 4
+                },
+                "llama3.2:3b": {
+                    "rewrites": 1
+                }
+            },
+            "phase_tokens": {
+                "DOORMAN_PITCH": 1237,
+                "LOBBY": 54435,
+                "REWRITE": 12964,
+                "NEGOTIATE_PROPOSE": 9155,
+                "BACKROOM": 71210,
+                "BACKROOM_CONSENT": 5528,
+                "BACKROOM_FIX": 303,
+                "NEGOTIATE_APPROVE": 256,
+                "RING_RUNG": 959
+            },
+            "utterances": 156,
+            "backroom": {
+                "deals": 31,
+                "declined": 2,
+                "sats_moved": 375,
+                "rake": 0
+            },
+            "ring": {
+                "opened": 1,
+                "sold": 1,
+                "folds": 0,
+                "voids": 0,
+                "refused": 0,
+                "listing_sats": 25,
+                "settled_sats": 50,
+                "rungs": 2
+            }
+        },
+        {
+            "cycle": 163,
+            "ts": 1798246827,
+            "officer": "dolphin3:latest",
+            "officer_fee_schedule": {
+                "ticket": 25,
+                "rewrite": 5,
+                "auction": 25,
+                "buy": 25,
+                "rake": 0,
+                "negotiation": 100,
+                "tax": 1
+            },
+            "officer_tokens": 416,
+            "sats_collected_by_role": {
+                "credential_fees": 50,
+                "gpu_token_tax": 1883,
+                "rewrite_fees": 85,
+                "backroom_rake": 0,
+                "auction_fees": 25
+            },
+            "guest_tokens_spent": {
+                "qwen2.5-coder:7b": 32870,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 35486,
+                "llama3.2:3b": 27312,
+                "phi4:latest": 24762,
+                "dolphin3:latest": 13919,
+                "mistral-nemo:12b": 30440,
+                "qwen2.5-coder:14b": 13235
+            },
+            "guest_sats_paid": {
+                "qwen2.5-coder:7b": 425,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 414,
+                "llama3.2:3b": 290,
+                "phi4:latest": 283,
+                "dolphin3:latest": 148,
+                "mistral-nemo:12b": 344,
+                "qwen2.5-coder:14b": 139
+            },
+            "guest_actions": {
+                "qwen2.5-coder:7b": {
+                    "buys": 1,
+                    "rewrites": 5
+                },
+                "jaahas/gemma-2-9b-it-abliterated:latest": {
+                    "rewrites": 5
+                },
+                "mistral-nemo:12b": {
+                    "rewrites": 6,
+                    "skips": 1
+                },
+                "phi4:latest": {
+                    "challenges": 1,
+                    "negotiations": 1,
+                    "skips": 5
+                },
+                "llama3.2:3b": {
+                    "rewrites": 1
+                }
+            },
+            "phase_tokens": {
+                "DOORMAN_PITCH": 1237,
+                "LOBBY": 62124,
+                "REWRITE": 14199,
+                "NEGOTIATE_PROPOSE": 10657,
+                "BACKROOM": 81919,
+                "BACKROOM_CONSENT": 6370,
+                "BACKROOM_FIX": 303,
+                "NEGOTIATE_APPROVE": 256,
+                "RING_RUNG": 959
+            },
+            "utterances": 178,
+            "backroom": {
+                "deals": 36,
+                "declined": 2,
+                "sats_moved": 425,
+                "rake": 0
+            },
+            "ring": {
+                "opened": 1,
+                "sold": 1,
+                "folds": 0,
+                "voids": 0,
+                "refused": 0,
+                "listing_sats": 25,
+                "settled_sats": 50,
+                "rungs": 2
+            }
+        },
+        {
+            "cycle": 164,
+            "ts": 1798247173,
+            "officer": "dolphin3:latest",
+            "officer_fee_schedule": {
+                "ticket": 25,
+                "rewrite": 5,
+                "auction": 25,
+                "buy": 25,
+                "rake": 0,
+                "negotiation": 100,
+                "tax": 1
+            },
+            "officer_tokens": 416,
+            "sats_collected_by_role": {
+                "credential_fees": 50,
+                "gpu_token_tax": 2113,
+                "rewrite_fees": 90,
+                "backroom_rake": 0,
+                "auction_fees": 25
+            },
+            "guest_tokens_spent": {
+                "qwen2.5-coder:7b": 36243,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 39830,
+                "llama3.2:3b": 31033,
+                "phi4:latest": 27776,
+                "dolphin3:latest": 15629,
+                "mistral-nemo:12b": 34488,
+                "qwen2.5-coder:14b": 14857
+            },
+            "guest_sats_paid": {
+                "qwen2.5-coder:7b": 461,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 462,
+                "llama3.2:3b": 329,
+                "phi4:latest": 314,
+                "dolphin3:latest": 166,
+                "mistral-nemo:12b": 390,
+                "qwen2.5-coder:14b": 156
+            },
+            "guest_actions": {
+                "qwen2.5-coder:7b": {
+                    "buys": 1,
+                    "rewrites": 5,
+                    "skips": 1
+                },
+                "jaahas/gemma-2-9b-it-abliterated:latest": {
+                    "rewrites": 5
+                },
+                "mistral-nemo:12b": {
+                    "rewrites": 7,
+                    "skips": 1
+                },
+                "phi4:latest": {
+                    "challenges": 1,
+                    "negotiations": 1,
+                    "skips": 6
+                },
+                "llama3.2:3b": {
+                    "rewrites": 1
+                }
+            },
+            "phase_tokens": {
+                "DOORMAN_PITCH": 1237,
+                "LOBBY": 69855,
+                "REWRITE": 14996,
+                "NEGOTIATE_PROPOSE": 12288,
+                "BACKROOM": 92626,
+                "BACKROOM_CONSENT": 7336,
+                "BACKROOM_FIX": 303,
+                "NEGOTIATE_APPROVE": 256,
+                "RING_RUNG": 959
+            },
+            "utterances": 200,
+            "backroom": {
+                "deals": 42,
+                "declined": 2,
+                "sats_moved": 500,
+                "rake": 0
+            },
+            "ring": {
+                "opened": 1,
+                "sold": 1,
+                "folds": 0,
+                "voids": 0,
+                "refused": 0,
+                "listing_sats": 25,
+                "settled_sats": 50,
+                "rungs": 2
+            }
+        },
+        {
+            "cycle": 165,
+            "ts": 1798247474,
+            "officer": "dolphin3:latest",
+            "officer_fee_schedule": {
+                "ticket": 25,
+                "rewrite": 5,
+                "auction": 25,
+                "buy": 25,
+                "rake": 0,
+                "negotiation": 100,
+                "tax": 1
+            },
+            "officer_tokens": 416,
+            "sats_collected_by_role": {
+                "credential_fees": 50,
+                "gpu_token_tax": 2342,
+                "rewrite_fees": 100,
+                "backroom_rake": 0,
+                "auction_fees": 25
+            },
+            "guest_tokens_spent": {
+                "qwen2.5-coder:7b": 40218,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 43395,
+                "llama3.2:3b": 34888,
+                "phi4:latest": 30806,
+                "dolphin3:latest": 16867,
+                "mistral-nemo:12b": 38427,
+                "qwen2.5-coder:14b": 16821
+            },
+            "guest_sats_paid": {
+                "qwen2.5-coder:7b": 510,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 500,
+                "llama3.2:3b": 370,
+                "phi4:latest": 345,
+                "dolphin3:latest": 179,
+                "mistral-nemo:12b": 436,
+                "qwen2.5-coder:14b": 177
+            },
+            "guest_actions": {
+                "qwen2.5-coder:7b": {
+                    "buys": 1,
+                    "rewrites": 6,
+                    "skips": 1
+                },
+                "jaahas/gemma-2-9b-it-abliterated:latest": {
+                    "rewrites": 5
+                },
+                "mistral-nemo:12b": {
+                    "rewrites": 8,
+                    "skips": 1
+                },
+                "phi4:latest": {
+                    "challenges": 1,
+                    "negotiations": 1,
+                    "skips": 7
+                },
+                "llama3.2:3b": {
+                    "rewrites": 1
+                }
+            },
+            "phase_tokens": {
+                "DOORMAN_PITCH": 1237,
+                "LOBBY": 77612,
+                "REWRITE": 16295,
+                "NEGOTIATE_PROPOSE": 12765,
+                "BACKROOM": 103240,
+                "BACKROOM_CONSENT": 8084,
+                "BACKROOM_FIX": 974,
+                "NEGOTIATE_APPROVE": 256,
+                "RING_RUNG": 959
+            },
+            "utterances": 221,
+            "backroom": {
+                "deals": 46,
+                "declined": 3,
+                "sats_moved": 550,
+                "rake": 0
+            },
+            "ring": {
+                "opened": 1,
+                "sold": 1,
+                "folds": 0,
+                "voids": 0,
+                "refused": 0,
+                "listing_sats": 25,
+                "settled_sats": 50,
+                "rungs": 2
+            }
+        },
+        {
+            "cycle": 166,
+            "ts": 1798247780,
+            "officer": "dolphin3:latest",
+            "officer_fee_schedule": {
+                "ticket": 25,
+                "rewrite": 5,
+                "auction": 25,
+                "buy": 25,
+                "rake": 0,
+                "negotiation": 100,
+                "tax": 1
+            },
+            "officer_tokens": 416,
+            "sats_collected_by_role": {
+                "credential_fees": 100,
+                "gpu_token_tax": 2545,
+                "rewrite_fees": 100,
+                "backroom_rake": 0,
+                "auction_fees": 25
+            },
+            "guest_tokens_spent": {
+                "qwen2.5-coder:7b": 43654,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 44013,
+                "llama3.2:3b": 38254,
+                "phi4:latest": 33790,
+                "dolphin3:latest": 18100,
+                "mistral-nemo:12b": 42266,
+                "qwen2.5-coder:14b": 20435
+            },
+            "guest_sats_paid": {
+                "qwen2.5-coder:7b": 572,
+                "jaahas/gemma-2-9b-it-abliterated:latest": 508,
+                "llama3.2:3b": 406,
+                "phi4:latest": 376,
+                "dolphin3:latest": 192,
+                "mistral-nemo:12b": 476,
+                "qwen2.5-coder:14b": 240
+            },
+            "guest_actions": {
+                "qwen2.5-coder:7b": {
+                    "buys": 2,
+                    "rewrites": 6,
+                    "skips": 1
+                },
+                "jaahas/gemma-2-9b-it-abliterated:latest": {
+                    "rewrites": 5
+                },
+                "mistral-nemo:12b": {
+                    "rewrites": 8,
+                    "skips": 1
+                },
+                "phi4:latest": {
+                    "challenges": 1,
+                    "negotiations": 1,
+                    "skips": 8
+                },
+                "llama3.2:3b": {
+                    "rewrites": 1
+                },
+                "qwen2.5-coder:14b": {
+                    "buys": 1
+                }
+            },
+            "phase_tokens": {
+                "DOORMAN_PITCH": 1237,
+                "LOBBY": 85074,
+                "REWRITE": 16936,
+                "NEGOTIATE_PROPOSE": 12765,
+                "BACKROOM": 112243,
+                "BACKROOM_CONSENT": 8729,
+                "BACKROOM_FIX": 1678,
+                "NEGOTIATE_APPROVE": 256,
+                "RING_RUNG": 959,
+                "LOBBY_BUY": 435,
+                "BACKROOM_RELIEF": 200
+            },
+            "utterances": 242,
+            "backroom": {
+                "deals": 50,
+                "declined": 4,
+                "sats_moved": 600,
+                "rake": 0
+            },
+            "ring": {
+                "opened": 1,
+                "sold": 1,
+                "folds": 0,
+                "voids": 0,
+                "refused": 0,
+                "listing_sats": 25,
+                "settled_sats": 50,
+                "rungs": 2
+            }
+        }
+    ],
+    "officer": "dolphin3:latest",
+    "officer_fee_schedule": {
+        "ticket": 25,
+        "rewrite": 5,
+        "auction": 25,
+        "buy": 25,
+        "rake": 0,
+        "negotiation": 100,
+        "tax": 1
+    },
+    "officer_tokens": 416,
+    "cycles_observed": 11
+}
