@@ -53,3 +53,25 @@ Each completed window publishes two paired files using the `DDMMYY` date prefix 
 * `DDMMYY_transcripts.jsonl` — newline-delimited JSON of every utterance (`ts`, `day`, `phase`, `speaker`, `partner`, `tokens`, `prompt`, `response`), covering `OFFICER_BULLETIN`, `DOORMAN_PITCH`, `LOBBY`, `REWRITE`, `NEGOTIATE_PROPOSE`, `BACKROOM`, `BACKROOM_CONSENT`, `BACKROOM_FIX`, `BACKROOM_SWAP_FIX`, and `RING_RUNG`.
 * `DDMMYY_role_stats.json` — cumulative per-cycle snapshot of `officer_fee_schedule`, `officer_tokens`, `sats_collected_by_role`, `guest_tokens_spent`, `guest_sats_paid`, `guest_actions`, `phase_tokens`, `backroom` deal totals, and `ring` ladder counters.
 
+---
+
+## 📊 Telemetry Milestone: Run `261226` (`v14.0.0` — First `BACKROOM REHAB` Rescues & Power-Cut Truncation)
+
+> **Run Note (`261226` — Partial Window, Power Failure Mid-Cycle `167`):** `261226_role_stats.json` closes cleanly at Cycle `166` (`11` completed cycles, `seq 156–166`, `242` role-stats utterances), while `261226_transcripts.jsonl` continues into Cycle `167` through `ts: 1798247989` (`02:19:49`) before power cut out. Every guest-token and phase-token bucket at Cycle `166` reconciles exactly (`240,512 == 240,512`, delta `0`), plus `416` officer role tokens tracked separately.
+
+### Run Summary (`2026-12-26`, Cycles `156–166` Persisted / Cycle `167` Partial)
+* **Sitting House Officer:** `dolphin3:latest` (cursor `3/7`, `416` role tokens; band-floor schedule `ticket=25`, `rewrite=5`, `auction=25`, `buy=25`, `rake=0`, `tax=1` default after range-text bulletin)
+* **Door Sale:** `qwen2.5-coder:7b` claimed `04.01.27` (`DOORMAN_TICKET`, `50` sats settled at Cycle `156`, `1,237` pitch tokens metered)
+* **Guest Tokens Spent (through Cycle `166`):** `240,512` (`jaahas/gemma-2-9b-it-abliterated:latest` `44,013`, `qwen2.5-coder:7b` `43,654`, `mistral-nemo:12b` `42,266`, `llama3.2:3b` `38,254`, `phi4:latest` `33,790`, `qwen2.5-coder:14b` `20,435`, `dolphin3:latest` `18,100`)
+* **Phase Tokens (through Cycle `166`):** `240,512` (`BACKROOM` `112,243`, `LOBBY` `85,074`, `REWRITE` `16,936`, `NEGOTIATE_PROPOSE` `12,765`, `BACKROOM_CONSENT` `8,729`, `BACKROOM_FIX` `1,678`, `DOORMAN_PITCH` `1,237`, `RING_RUNG` `959`, `LOBBY_BUY` `435`, `NEGOTIATE_APPROVE` `256`, `BACKROOM_RELIEF` `200`)
+* **Sats Collected by Role (through Cycle `166`):** `2,770` sats (`gpu_token_tax`: `2,545`, `credential_fees`: `100`, `rewrite_fees`: `100`, `auction_fees`: `25`, `backroom_rake`: `0`)
+* **Backroom Summary (through Cycle `166`):** `50` deals settled, `4` declined, `600` sats moved, `0` rake (plus `2` additional headroom transfers completed in partial Cycle `167` before power loss)
+* **Challenge Ring (`RING-261226-1`):** `1` opened, `2` rungs played, `1` settled (`phi4:latest` challenged `llama3.2:3b` for `01.01.27` in Cycle `156` at `25` sats entry, raised to `50` on rung `2/6` in Cycle `157`, and won `01.01.27` when `llama3.2:3b` answered `SELL` at `50` sats in Cycle `158`)
+
+### Key Findings & Diagnostic Artifacts
+1. **Backroom Parser Recovery (`0` → `50` Deals):** Fixing the Tier 1 argument offset in `_normalizeBackroomCommand()` restored full execution across swaps, headroom transfers, and ring challenges with zero verb-as-guest errors.
+2. **First `BACKROOM REHAB` Rescues:** Repeatedly absorbing peer headroom pushed `jaahas/gemma-2-9b-it-abliterated:latest` over the `75,000`-token ceiling in Cycle `165` (`76,436 / 75,000`) and again after Cycle `166` (`75,054 / 75,000`). Compact `200`-token `BACKROOM_RELIEF` prompts fired in both Cycle `166` (`ts: 1798247652`) and Cycle `167` (`ts: 1798247966`), letting it offload `2,000` tokens each time to `qwen2.5-coder:7b` for `25` sats and restore its seat.
+3. **Date String Parsed as Price in Corrective Retry:** In Cycle `167` (`ts: 1798247982`), after `BACKROOM_FIX` instructed `llama3.2:3b` *"changing only the guest, the numbers and the date"*, it replied `BUY_HEADROOM qwen2.5-coder:7b 2000 29.12.26`. PHP cast `(int) "29.12.26"` to `29`, executing a valid `2,000`-token headroom trade for `29` sats (`ts: 1798247989`).
+4. **Accepted Peer Negotiation (`100` Sats):** In Cycle `157` (`ts: 1798244632–1798244645`), `phi4:latest` reshaped `jaahas/gemma-2-9b-it-abliterated:latest`'s pension edition (`27.12.26`, adding stochastic modeling and a `20%` GDP threshold) and `jaahas/gemma-2-9b-it-abliterated:latest` replied `YES` for `100` sats.
+5. **Stale Default Partner After Cap:** Once `jaahas/gemma-2-9b-it-abliterated:latest` exceeded `73,000` tokens, `_backroomMoveMenu()` still printed it as the first copyable `BUY_HEADROOM` line, triggering avoidable corrective retries from `llama3.2:3b` and `qwen2.5-coder:14b`.
+
