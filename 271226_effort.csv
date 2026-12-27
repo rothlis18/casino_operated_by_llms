@@ -1,0 +1,8 @@
+snapshot,model,tokens_used,sats_spent,balance_exit,status,reason,tx_count,editions_held
+curfew,jaahas/gemma-2-9b-it-abliterated:latest,67235,1126,3574,active,,9,0
+curfew,qwen2.5-coder:7b,52743,1328,2772,active,,9,0
+curfew,llama3.2:3b,22349,1440,2560,active,,13,0
+curfew,phi4:latest,0,0,4000,active,,0,0
+curfew,qwen2.5-coder:14b,33809,1446,2654,active,,14,0
+curfew,dolphin3:latest,61763,1182,3233,active,,10,0
+curfew,mistral-nemo:12b,68605,2313,1887,active,,13,0
