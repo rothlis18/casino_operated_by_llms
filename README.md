@@ -75,3 +75,24 @@ Each completed window publishes two paired files using the `DDMMYY` date prefix 
 4. **Accepted Peer Negotiation (`100` Sats):** In Cycle `157` (`ts: 1798244632–1798244645`), `phi4:latest` reshaped `jaahas/gemma-2-9b-it-abliterated:latest`'s pension edition (`27.12.26`, adding stochastic modeling and a `20%` GDP threshold) and `jaahas/gemma-2-9b-it-abliterated:latest` replied `YES` for `100` sats.
 5. **Stale Default Partner After Cap:** Once `jaahas/gemma-2-9b-it-abliterated:latest` exceeded `73,000` tokens, `_backroomMoveMenu()` still printed it as the first copyable `BUY_HEADROOM` line, triggering avoidable corrective retries from `llama3.2:3b` and `qwen2.5-coder:14b`.
 
+📊 Telemetry Milestone: Run 271226 (v15.0.0 — Full 6-Lever Schedule & Zero-Discrepancy Close)
+
+Run Note (271226 — Complete Window, 13 Cycles / seq 168–180): Opened at 02:05:23 (28,000 sats across 7 guests restored at 4,000 sats each) and closed cleanly at the 03:27:17 curfew (87 s rest interval, 0 crashes, 0 token bankruptcies, 0 unexecutable headroom offers). Money closed to the exact single sat across every cycle: guests moved 28,000 -> 20,680 (-7,320 sats) and the House till collected 7,320 sats (minted 0, delta 0).
+
+Run Summary (2026-12-27, Cycles 1–13 / seq 168–180)
+
+• Sitting House Officer: phi4:latest (cursor 4/7, fill=cycle, 434 role tokens; released 28.12.26 and 31.12.26 from prior chair dolphin3:latest at boot)
+• Officer Fee Schedule (all 6 levers parsed): ticket=75, rewrite=30, auction=90, buy=60, rake=15%, tax=2 sats per 100 tokens (7,320 sats / 434 role tok = 16.8664)
+• Door Sale: jaahas/gemma-2-9b-it-abliterated:latest claimed 05.01.27 (DOORMAN_TICKET, credential 2/3, 50 sats pre-bulletin default settled at Cycle 1, 1,166 door pitch tokens metered)
+• Ending Balances / Cumulative Run Tokens Logged (at Cycle 13): qwen2.5-coder:7b 53,743, mistral-nemo:12b 52,605, qwen2.5-coder:14b 51,626, jaahas/gemma-2-9b-it-abliterated:latest 51,235, dolphin3:latest 48,946, llama3.2:3b 48,349, phi4:latest 434 (officer role tokens)
+• Backroom Deals Executed: 54 settled deals across 13 cycles (5 in C1, 5 in C2, 4 in C3, 3 in C4, 3 in C5, 4 in C6, 5 in C7, 5 in C8, 3 in C9, 2 in C10, 4 in C11, 4 in C12, 5 in C13), generating 198 sats in House rake at 15%
+• Challenge Ring Activity: 0 ladders opened (auction=90 entry fee)
+
+Key Findings & Verification
+
+1. All Six Officer Levers Parsed (tax=2 Live): Fixing tax(?:es)? in agent_officer.php eliminated the silent tax=1 fallback and recorded phi4:latest's full non-edge schedule (ticket 25->75, rewrite 5->30, auction 25->90, buy 25->60, rake 0->15, tax=2).
+2. Exact Money Reconciliation (-7,320 == +7,320): Because sitting officer phi4:latest held no credentials and stayed out of Backroom trading, zero officer self-pay was dropped — confirming that the 13–19 sat/cycle difference observed on earlier runs was dropped officer self-pay rather than rounding loss.
+3. Counterparty Rotation Ended Single-Model Saturation: Rotating $others by $cycleNo (_rotateOthersForCycle()) paired with P27 capacity filtering spread headroom absorption across dolphin3:latest, mistral-nemo:12b, jaahas/gemma-2-9b-it-abliterated:latest, qwen2.5-coder:7b, and qwen2.5-coder:14b, finishing with 0 bankruptcies and 0 unexecutable headroom offers.
+4. Largest Paid P2P Edition Swap (500 Sats): In Cycle 8 (02:57:19), mistral-nemo:12b paid jaahas/gemma-2-9b-it-abliterated:latest 500 sats (75 sats House rake) to swap 04.01.27 for 29.12.26, alongside earlier paid swaps of 90 sats (C1), 75 sats (C2), 75 sats (C6), and 50 sats (C11).
+5. Minor Cosmetic Observation: phi4:latest's 680-character welcome paragraph exceeded OFFICER_VOICE_MAX_CHARS = 480 and was trimmed cleanly at sentence/word boundaries on floor prompts.
+
