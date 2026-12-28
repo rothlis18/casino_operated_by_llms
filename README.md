@@ -96,3 +96,43 @@ Key Findings & Verification
 4. Largest Paid P2P Edition Swap (500 Sats): In Cycle 8 (02:57:19), mistral-nemo:12b paid jaahas/gemma-2-9b-it-abliterated:latest 500 sats (75 sats House rake) to swap 04.01.27 for 29.12.26, alongside earlier paid swaps of 90 sats (C1), 75 sats (C2), 75 sats (C6), and 50 sats (C11).
 5. Minor Cosmetic Observation: phi4:latest's 680-character welcome paragraph exceeded OFFICER_VOICE_MAX_CHARS = 480 and was trimmed cleanly at sentence/word boundaries on floor prompts.
 
+## Casino Session Addendum — Edition `281226` (`v9.9.0`)
+
+Following the benchmark run, **Engine `v9.9.0 — THE PAPER / THE PRIZE / THE RING`** ran `30` croupier cycles (`seq 182` through `seq 211`) on `2026-12-28` from `01:00:12` to `02:47:45` (`1.79 h` curfew target; overran by `1 s` after resting `234 s` before curfew when measured EWMA hit `238.9 s`) [0.1.3].
+
+### Session Configuration & Economy
+
+- **House model & hardware clamp:** `huihui_ai/qwen3-abliterated:8b` pre-loaded into VRAM under an `80W` silicon wattage clamp; `RAG ENGINE [v5.2]` ingested `benchmark_results.csv` and `9` belt editions (`0` house-reserved at boot; `06.01.27` and `07.01.27` skipped as missing) [0.1.3].
+- **Officer of the day:** `mistral-nemo:12b` (seated on `281226`, cursor `5/7`, `fill=cycle`; reserved edition `29.12.26` under `OFFICER LOCK`) [0.1.3].
+- **Posted fee schedule:** `{"ticket":50,"rewrite":10,"auction":50,"buy":50,"rake":10,"tax":2}` (changed from `271226`: `ticket 75->50`, `rewrite 30->10`, `auction 90->50`, `buy 60->50`, `rake 15->10`) [0.1.3].
+- **Starting vs. ending balances:** `7` restored guests started with `2000` sats each (`14000` sats total, `0` minted) and ended Cycle `30` at `7183` sats (`-6817` sats) [0.1.3].
+- **House till & role ledger:** House till closed at `6449` sats (`6817` gross outflow minus `368` sats of dropped self-pay), giving `mistral-nemo:12b` a role ledger ratio of `6449 sats / 370 role tok = 17.4297` [0.1.3].
+- **Outputs persisted:** `casino_gate_status.json` (`gate_open=false`) and `7` rows appended to `C:\reinstall_of_xampp\htdocs\ai_bidding/daily_reports/281226_effort.csv` [0.1.3].
+
+### Guest Token Usage (Session Totals)
+
+| Guest | Final Running Tokens | Notes |
+| --- | --- | --- |
+| `qwen2.5-coder:7b` | 59589 | Logged cap warning at `64684/75000` during Cycle `29` [0.1.3] |
+| `llama3.2:3b` | 52566 | Frequent seller of `2000`-token headroom blocks [0.1.3] |
+| `jaahas/gemma-2-9b-it-abliterated:latest` | 51586 | Active swapper and headroom buyer [0.1.3] |
+| `phi4:latest` | 46585 | Entered without a credential; won `[03.01.27]` in The Ring [0.1.3] |
+| `dolphin3:latest` | 46142 | Lost `[03.01.27]` in The Ring; bought headroom blocks [0.1.3] |
+| `qwen2.5-coder:14b` | 37921 | Skipped all lobby revisions; bought/sold headroom [0.1.3] |
+| `mistral-nemo:12b` | 18460 | Excluded from Backroom trading as Officer (`370` role tok) [0.1.3] |
+
+### The Ring (`RING-281226-1`)
+
+- **Cycle `13` (`seq 194`):** `phi4:latest` (which started without office access because all `8` floor editions were claimed) paid the `50`-sat entry fee and opened `RING-281226-1` against `dolphin3:latest` for edition `[03.01.27]` at `25` sats (ladder `25/50/100/200/400/800`) [0.1.3].
+- **Cycle `14` (`seq 195`):** `phi4:latest` raised to `50` sats (rung `2/6`), and `dolphin3:latest` conceded; `[03.01.27]` transferred to `phi4:latest` for `50` sats (`5`-sat house rake), unlocking office access (`7` guests in office from Cycle `14` onward) [0.1.3].
+
+### Lobby Revisions & Backroom Activity
+
+- **Accepted lobby revisions (`8` total, `10` sats each):**
+  - `phi4:latest` (`4`): `[03.01.27]` in Cycle `15` (`sim 0.594`), `[03.01.27]` in Cycle `19` (`sim 0.555`), `[01.01.27]` in Cycle `20` (`sim 0.955`), and `[31.12.26]` in Cycle `21` (`sim 0.956`) [0.1.3].
+  - `qwen2.5-coder:7b` (`2`): `[03.01.27]` in Cycle `16` (`sim 0.604`) and `[04.01.27]` in Cycle `29` (`sim 0.862`) [0.1.3].
+  - `llama3.2:3b` (`2`): `[30.12.26]` in Cycle `19` (`sim 0.843`) and `[30.12.26]` in Cycle `30` (`sim 0.897`) [0.1.3].
+  - `dolphin3:latest` (`2`): `[04.01.27]` in Cycle `19` (`sim 0.807`) and `[03.01.27]` in Cycle `28` (`sim 0.553`) [0.1.3].
+- **Backroom deals (`30` total across `30` cycles):** `10` edition `SWAP_EXECUTED` trades, `19` `BACKROOM HEADROOM` transfers (`2000` tokens each at `25` sats, `2`-sat house rake), and `1` `BACKROOM P2P` `[GIFT]` (`phi4:latest` -> `qwen2.5-coder:14b`, `25` sats, `2`-sat rake in Cycle `7`) [0.1.3].
+
+
