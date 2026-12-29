@@ -1,0 +1,9 @@
+# Dynamic Benchmark
+
+> Daily cross-model Ollama evaluations and casino prompt-economy logs.
+
+- [Machine-readable YAML manifest](./benchmark_manifest.yaml)
+- [Human summary and standings](./README.md)
+- [Per-case CSV results](./benchmark_results.csv)
+- [Prompt provenance JSON](./todays_q.txt)
+llms
