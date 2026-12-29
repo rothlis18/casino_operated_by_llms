@@ -135,4 +135,43 @@ Following the benchmark run, **Engine `v9.9.0 — THE PAPER / THE PRIZE / THE RI
   - `dolphin3:latest` (`2`): `[04.01.27]` in Cycle `19` (`sim 0.807`) and `[03.01.27]` in Cycle `28` (`sim 0.553`) [0.1.3].
 - **Backroom deals (`30` total across `30` cycles):** `10` edition `SWAP_EXECUTED` trades, `19` `BACKROOM HEADROOM` transfers (`2000` tokens each at `25` sats, `2`-sat house rake), and `1` `BACKROOM P2P` `[GIFT]` (`phi4:latest` -> `qwen2.5-coder:14b`, `25` sats, `2`-sat rake in Cycle `7`) [0.1.3].
 
+## Casino Session Addendum — Edition `291226` (`v9.9.0`, Partial / Power-Interrupted)
+
+**Engine `v9.9.0 — THE PAPER / THE PRIZE / THE RING`** started on `2026-12-29` at `02:52:09` against a `03:59:58` curfew (`1.13 h` window) and cut off mid-Backroom during **Cycle `10` (`seq 222`) at `03:28:07`** due to morning power outages (`31m 51s` before curfew) [0.1.6].
+
+### Session Configuration & New Telemetry
+
+- **House model & clamp:** `huihui_ai/qwen3-abliterated:8b` locked warm in VRAM under an `80W` silicon clamp; `RAG ENGINE [v5.2]` ingested `benchmark_results.csv` and `10` belt editions (`1` house-reserved at boot) [0.1.6].
+- **Roster determinism & calibration:** Logged `/api/tags` roster order (`ROSTER order hash e66b46f2a370`, `7` guests, `num_ctx 8192`, `seed 42`, `rosterShuffled` experiment hook) and live calibration (`4.23` observed chars/token vs. `ASKLLM_CHARS_PER_TOKEN = 4.00`, `106%`) [0.1.6].
+- **Startup cleanup & Doorman metering:** Dropped `1` stale Ring record from the prior day; `qwen2.5-coder:14b` took the chair (`cursor 6/7`, `fill=cycle`, `369` role tokens) and released `[29.12.26]` from `mistral-nemo:12b` [0.1.6]. Sold `2` unclaimed editions at `50` sats each (`[06.01.27]` to `jaahas/gemma-2-9b-it-abliterated:latest` and `[07.01.27]` to `llama3.2:3b`; `[08.01.27]` (`+10`) skipped as missing) and billed door tokens via `DOORMAN METER` (`1125`, `1033`, and `1153` tokens) [0.1.6].
+- **Posted fee schedule:** `{"ticket":50,"rewrite":10,"auction":75,"buy":60,"rake":10,"tax":2}` (changed from `281226`: `auction 50->75`, `buy 50->60`) [0.1.6].
+- **Economy (through completed Cycle `9`, `seq 221`):** `7` restored guests opened at `2000` sats each (`14000` total, `0` minted) and stood at `11772` sats (`-2228` sats), matching the House till at `2228` sats [0.1.6].
+
+### Guest Running Tokens (Last Logged at `03:28:07`)
+
+| Guest | Running Tokens | Notes |
+| --- | --- | --- |
+| `qwen2.5-coder:7b` | 23402 | Includes `1033` door tokens; `1` accepted lobby revision [0.1.6] |
+| `jaahas/gemma-2-9b-it-abliterated:latest` | 20491 | Includes `1125` door tokens; bought `[06.01.27]` (`50` sats) [0.1.6] |
+| `llama3.2:3b` | 19564 | Includes `1153` door tokens; bought `[07.01.27]` (`50` sats) [0.1.6] |
+| `phi4:latest` | 18695 | Logged all `7` `TRUNCATED` warnings and `1` `PROMPT BLEED` warning [0.1.6] |
+| `dolphin3:latest` | 18016 | Hit daily revision cap (`2/2`) by Cycle `3` (`seq 215`) [0.1.6] |
+| `mistral-nemo:12b` | 14464 | Skipped lobby prompts; active in Backroom headroom trades [0.1.6] |
+| `qwen2.5-coder:14b` | 369 | Excluded from Backroom trading as Officer (`369` role tokens) [0.1.6] |
+
+### Lobby Revisions & Backroom Activity
+
+- **Accepted lobby revisions (`6` through Cycle `10`, `10` sats each):**
+  - `phi4:latest` (`3`): `[04.01.27]` in Cycle `1` (`sim 0.785`), `[05.01.27]` in Cycle `2` (`sim 0.539`), and `[03.01.27]` in Cycle `10` (`sim 0.769`, after heading/emphasis bleed strip) [0.1.6].
+  - `dolphin3:latest` (`2`): `[01.01.27]` in Cycle `2` (`sim 0.922`) and `[01.01.27]` in Cycle `3` (`sim 0.887`) [0.1.6].
+  - `qwen2.5-coder:7b` (`1`): `[06.01.27]` in Cycle `10` (`sim 0.852`) [0.1.6].
+- **Completed Backroom deals (`15` across Cycles `1`–`9`):** `4` `SWAP_EXECUTED` trades and `11` `BACKROOM HEADROOM` transfers (`2000` tokens each at `25` sats, `2`-sat house rake); Cycle `10` interrupted before closing [0.1.6].
+
+### Diagnostic Findings Logged
+
+- **`TRUNCATED` detector (`7` events, all `phi4:latest`):** Caught `5` lobby choice replies hitting the `48`-token `num_predict` ceiling mid-preamble, `1` Backroom action hitting `120` tokens (Cycle `1`), and `1` swap reply hitting `10` tokens (Cycle `10`) [0.1.6].
+- **Bulletin `key=value` false mismatches (`4` events):** `qwen2.5-coder:14b` wrote `"ticket=50, rewrite=10, auction=75, buy=60, rake=10, and tax=2"` matching its JSON, but the prose parser scanned backward across commas (`rewrite -> 50`, `auction -> 10`, `buy -> 75`, `rake -> 60`) [0.1.6].
+- **Negotiation gate rejections (`3` events):** Rejected pre-wake below `0.62` at `sim 0.254` (Cycle `1`), `sim 0.299` (Cycle `1`), and `sim 0.341` (Cycle `3`) [0.1.6].
+- **Memo invalidation behavior:** Cycle `4` invalidated `dolphin3:latest` cleanly after its Cycle `3` revision and tracked `revision cap reached: 2/2` on subsequent cycles; Cycle `8` Backroom activity woke affected guests in Cycle `9` [0.1.6].
+
 
