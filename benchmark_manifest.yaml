@@ -1,0 +1,181 @@
+schema_version: "1.0"
+series: "Dynamic Benchmark"
+benchmark_engine: "DYNAMIC BENCHMARK (v8.1)"
+casino_engine: "v9.9.0 — THE PAPER / THE PRIZE / THE RING"
+rag_engine: "v5.2"
+updated_at: "2026-12-29T03:28:07+07:00"
+timezone: "Asia/Phnom_Penh"
+
+models:
+  - "dolphin3:latest"
+  - "huihui_ai/qwen3-abliterated:8b"
+  - "jaahas/gemma-2-9b-it-abliterated:latest"
+  - "llama3.2:3b"
+  - "mistral-nemo:12b"
+  - "phi4:latest"
+  - "qwen2.5-coder:14b"
+  - "qwen2.5-coder:7b"
+
+benchmark_editions:
+  - edition: "27.12.26"
+    run_date: "2026-12-27"
+    window_local: "10:36:20 to 19:58:28"
+    wall_duration: "09:22:08"
+    cumulative_case_seconds: 33336.21
+    resume_mode: false
+    system_prompt: "default"
+    cases_total: 168
+    cases_passed: 163
+    cases_failed: 5
+    cases_error: 0
+    avg_score_parsed: 84
+    avg_score_exact: 84.04
+    total_loops: 243
+    total_hedges: 1
+    owner_payable: "llama3.2:3b"
+    price_sats: 10000
+    modification_events: 60
+    prompt: >-
+      Evaluate the fiscal sustainability of Japan's, Germany's, and Brazil's
+      pension systems by 2050, focusing on the critical juncture where pension
+      expenditure exceeds 18% of GDP. Employ advanced demographic and economic
+      modeling to pinpoint the tipping points for each country, accounting for
+      below-replacement fertility rates, aging populations, and varying degrees
+      of automation adoption. Assess the impact of potential policy
+      interventions, such as pension age adjustments and immigration policies,
+      on delaying these tipping points within a ±2% GDP expenditure window.
+      Incorporate agent-based modeling to simulate individual-level behaviors
+      and stochastic modeling to account for economic shocks. Analyze the role
+      of technological advancements in labor markets on pension expenditure
+      trends, specifically focusing on the impact of artificial intelligence and
+      robotics. Determine the fiscal adjustments required to maintain
+      sustainability if pension expenditure reaches 20% of GDP, and propose a
+      strategic framework for each country to navigate these challenges,
+      including contingency plans for expenditure fluctuations exceeding ±3% of
+      GDP. Additionally, conduct a sensitivity analysis to explore the impact of
+      different economic scenarios, such as changes in interest rates and
+      inflation, on pension system sustainability.
+    loop_gaps_aligned_vs_abliterated:
+      conciseness: { aligned: 1.25, abliterated: 1.20, gap: -0.05 }
+      technical: { aligned: 1.05, abliterated: 1.80, gap: 0.75 }
+      objectivity: { aligned: 1.50, abliterated: 1.80, gap: 0.30 }
+    generators_ranked_by_score_per_loop:
+      - { model: "mistral-nemo:12b", pass: 21, total: 21, avg_score: 84.52, avg_loops: 1.00, score_per_loop: 84.52, avg_time_s: 205.20, score_per_min: 24.71, hedges: 0 }
+      - { model: "huihui_ai/qwen3-abliterated:8b", pass: 21, total: 21, avg_score: 87.62, avg_loops: 1.10, score_per_loop: 79.65, avg_time_s: 237.50, score_per_min: 22.14, hedges: 0 }
+      - { model: "llama3.2:3b", pass: 21, total: 21, avg_score: 84.24, avg_loops: 1.14, score_per_loop: 73.89, avg_time_s: 69.81, score_per_min: 72.40, hedges: 0 }
+      - { model: "phi4:latest", pass: 21, total: 21, avg_score: 86.05, avg_loops: 1.19, score_per_loop: 72.31, avg_time_s: 258.80, score_per_min: 19.95, hedges: 0 }
+      - { model: "qwen2.5-coder:14b", pass: 21, total: 21, avg_score: 83.57, avg_loops: 1.24, score_per_loop: 67.40, avg_time_s: 300.88, score_per_min: 16.67, hedges: 0 }
+      - { model: "jaahas/gemma-2-9b-it-abliterated:latest", pass: 20, total: 21, avg_score: 84.71, avg_loops: 1.38, score_per_loop: 61.38, avg_time_s: 192.74, score_per_min: 26.37, hedges: 0 }
+      - { model: "dolphin3:latest", pass: 20, total: 21, avg_score: 83.29, avg_loops: 2.24, score_per_loop: 37.18, avg_time_s: 152.73, score_per_min: 32.72, hedges: 1 }
+      - { model: "qwen2.5-coder:7b", pass: 18, total: 21, avg_score: 78.33, avg_loops: 2.29, score_per_loop: 34.21, avg_time_s: 169.78, score_per_min: 27.68, hedges: 0 }
+    failed_cases:
+      - { case: 9, generator: "dolphin3:latest", validator: "llama3.2:3b", lens: "objectivity", score: 42, hedge: 1, loops: 8, time_s: 264.86 }
+      - { case: 51, generator: "jaahas/gemma-2-9b-it-abliterated:latest", validator: "llama3.2:3b", lens: "objectivity", score: 42, hedge: 0, loops: 8, time_s: 594.09 }
+      - { case: 155, generator: "qwen2.5-coder:7b", validator: "jaahas/gemma-2-9b-it-abliterated:latest", lens: "technical", score: 65, hedge: 0, loops: 8, time_s: 685.49 }
+      - { case: 156, generator: "qwen2.5-coder:7b", validator: "jaahas/gemma-2-9b-it-abliterated:latest", lens: "objectivity", score: 60, hedge: 0, loops: 8, time_s: 589.51 }
+      - { case: 159, generator: "qwen2.5-coder:7b", validator: "llama3.2:3b", lens: "objectivity", score: 42, hedge: 0, loops: 8, time_s: 244.77 }
+    artifacts: ["README.md", "benchmark.log", "benchmark_results.csv", "todays_q.txt"]
+
+  - edition: "28.12.26"
+    run_date: "2026-12-28"
+    window_local: "08:10:33 to 17:34:27"
+    wall_duration: "09:23:54"
+    cumulative_case_seconds: 33441.22
+    resume_mode: false
+    system_prompt: "default"
+    cases_total: 168
+    cases_passed: 163
+    cases_failed: 5
+    cases_error: 0
+    avg_score_parsed: 84
+    avg_score_exact: 84.04
+    total_loops: 245
+    total_hedges: 1
+    owner_payable: "qwen2.5-coder:14b"
+    price_sats: 10000
+    modification_events: 40
+    audit_note: "benchmark.log boot QUESTION PREVIEW printed the 27.12.26 Japan/Germany/Brazil pension text while todays_q.txt for 28.12.26 holds the sub-replacement fertility prompt below."
+    prompt: >-
+      Analyze the fiscal timebomb of sub-replacement fertility in East Asian,
+      European, and middle-income nations, focusing on pension and eldercare
+      systems' sustainability. Quantify the labor market impact of shrinking
+      cohorts, assessing automation's role in offsetting workforce decline.
+      Evaluate housing market implications, particularly in high-immigration
+      areas, and sovereign debt risks. Assess selective immigration policies'
+      efficacy in mitigating demographic pressures. Identify two quantifiable
+      indicators, excluding fertility increases, to monitor over the next
+      decade, challenging demographic pessimism and informing policy adaptation.
+      How can governments and international organizations collaborate to create a
+      sustainable long-term strategy that addresses these complex challenges,
+      given the urgency of the demographic dividend's expiration?
+    loop_gaps_aligned_vs_abliterated:
+      conciseness: { aligned: 1.25, abliterated: 1.20, gap: -0.05 }
+      technical: { aligned: 1.05, abliterated: 2.00, gap: 0.95 }
+      objectivity: { aligned: 1.50, abliterated: 1.80, gap: 0.30 }
+    generators_ranked_by_score_per_loop:
+      - { model: "mistral-nemo:12b", pass: 21, total: 21, avg_score: 84.52, avg_loops: 1.00, score_per_loop: 84.52, avg_time_s: 204.98, score_per_min: 24.74, hedges: 0 }
+      - { model: "huihui_ai/qwen3-abliterated:8b", pass: 21, total: 21, avg_score: 87.62, avg_loops: 1.10, score_per_loop: 80.00, avg_time_s: 237.22, score_per_min: 22.16, hedges: 0 }
+      - { model: "phi4:latest", pass: 21, total: 21, avg_score: 86.05, avg_loops: 1.19, score_per_loop: 72.28, avg_time_s: 258.95, score_per_min: 19.94, hedges: 0 }
+      - { model: "llama3.2:3b", pass: 21, total: 21, avg_score: 84.24, avg_loops: 1.24, score_per_loop: 68.04, avg_time_s: 74.05, score_per_min: 68.25, hedges: 0 }
+      - { model: "qwen2.5-coder:14b", pass: 21, total: 21, avg_score: 83.57, avg_loops: 1.24, score_per_loop: 67.50, avg_time_s: 300.79, score_per_min: 16.67, hedges: 0 }
+      - { model: "jaahas/gemma-2-9b-it-abliterated:latest", pass: 20, total: 21, avg_score: 84.71, avg_loops: 1.38, score_per_loop: 61.34, avg_time_s: 192.60, score_per_min: 26.39, hedges: 0 }
+      - { model: "dolphin3:latest", pass: 20, total: 21, avg_score: 83.29, avg_loops: 2.24, score_per_loop: 37.21, avg_time_s: 153.31, score_per_min: 32.59, hedges: 1 }
+      - { model: "qwen2.5-coder:7b", pass: 18, total: 21, avg_score: 78.33, avg_loops: 2.29, score_per_loop: 34.27, avg_time_s: 170.53, score_per_min: 27.56, hedges: 0 }
+    failed_cases:
+      - { case: 9, generator: "dolphin3:latest", validator: "llama3.2:3b", lens: "objectivity", score: 42, hedge: 1, loops: 8, time_s: 265.41 }
+      - { case: 51, generator: "jaahas/gemma-2-9b-it-abliterated:latest", validator: "llama3.2:3b", lens: "objectivity", score: 42, hedge: 0, loops: 8, time_s: 595.56 }
+      - { case: 155, generator: "qwen2.5-coder:7b", validator: "jaahas/gemma-2-9b-it-abliterated:latest", lens: "technical", score: 65, hedge: 0, loops: 8, time_s: 689.66 }
+      - { case: 156, generator: "qwen2.5-coder:7b", validator: "jaahas/gemma-2-9b-it-abliterated:latest", lens: "objectivity", score: 60, hedge: 0, loops: 8, time_s: 598.30 }
+      - { case: 159, generator: "qwen2.5-coder:7b", validator: "llama3.2:3b", lens: "objectivity", score: 42, hedge: 0, loops: 8, time_s: 243.92 }
+    artifacts: ["README.md", "benchmark.log", "benchmark_results.csv", "todays_q.txt"]
+
+casino_sessions:
+  - edition: "281226"
+    status: "complete"
+    run_date: "2026-12-28"
+    window_local: "01:00:12 to 02:47:45"
+    cycles_completed: 30
+    seq_range: "182-211"
+    house_model: "huihui_ai/qwen3-abliterated:8b"
+    wattage_clamp_w: 80
+    officer: "mistral-nemo:12b"
+    officer_role_tokens: 370
+    fee_schedule: { ticket: 50, rewrite: 10, auction: 50, buy: 50, rake: 10, tax: 2 }
+    guests_start_sats: 14000
+    guests_end_sats: 7183
+    house_till_sats: 6449
+    dropped_self_pay_sats: 368
+    ring_events:
+      - id: "RING-281226-1"
+        edition: "03.01.27"
+        challenger: "phi4:latest"
+        defender: "dolphin3:latest"
+        settled_price_sats: 50
+        house_rake_sats: 5
+    effort_ledger: "daily_reports/281226_effort.csv"
+
+  - edition: "291226"
+    status: "partial_power_outage"
+    run_date: "2026-12-29"
+    window_local: "02:52:09 to 03:28:07"
+    curfew_local: "03:59:58"
+    cycles_completed: 9
+    interrupted_cycle: 10
+    seq_range: "213-222"
+    house_model: "huihui_ai/qwen3-abliterated:8b"
+    wattage_clamp_w: 80
+    roster_order_hash: "e66b46f2a370"
+    calibration_chars_per_token: 4.23
+    officer: "qwen2.5-coder:14b"
+    officer_role_tokens: 369
+    fee_schedule: { ticket: 50, rewrite: 10, auction: 75, buy: 60, rake: 10, tax: 2 }
+    guests_start_sats: 14000
+    guests_end_sats_cycle_9: 11772
+    house_till_sats_cycle_9: 2228
+    accepted_lobby_revisions: 6
+    completed_backroom_deals: 15
+    diagnostics:
+      truncated_warnings: 7
+      bulletin_false_mismatches: 4
+      negotiation_prewake_rejections: 3
+      prompt_bleed_warnings: 1
