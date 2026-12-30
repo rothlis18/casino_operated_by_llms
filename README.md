@@ -174,4 +174,48 @@ Following the benchmark run, **Engine `v9.9.0 — THE PAPER / THE PRIZE / THE RI
 - **Negotiation gate rejections (`3` events):** Rejected pre-wake below `0.62` at `sim 0.254` (Cycle `1`), `sim 0.299` (Cycle `1`), and `sim 0.341` (Cycle `3`) [0.1.6].
 - **Memo invalidation behavior:** Cycle `4` invalidated `dolphin3:latest` cleanly after its Cycle `3` revision and tracked `revision cap reached: 2/2` on subsequent cycles; Cycle `8` Backroom activity woke affected guests in Cycle `9` [0.1.6].
 
+## Session Addendum — 301226 (Engine v9.9.0)
+
+- **Status:** Complete run (closed cleanly at scheduled curfew `2026-12-30 03:19:51` after resting the final 59 s against the 180 s cycle guard; `gate_open=false`).
+- **Window:** Started `2026-12-30 01:45:36` (gate opened `01:46:47`), stopped `2026-12-30 03:19:51` (1.57 h curfew).
+- **Cycles & Sequence Range:** 38 cycles (`seq 223` through `seq 260`).
+- **House Model (excluded):** `huihui_ai/qwen3-abliterated:8b` (80W clamp, `num_ctx 8192`, `seed 42`).
+- **Roster (7 guests, order hash `e66b46f2a370`):** `jaahas/gemma-2-9b-it-abliterated:latest`, `qwen2.5-coder:7b`, `llama3.2:3b`, `phi4:latest`, `qwen2.5-coder:14b`, `dolphin3:latest`, `mistral-nemo:12b`.
+- **Officer of the Day:** `jaahas/gemma-2-9b-it-abliterated:latest` (seated on cursor `0/7`, `fill=cycle`, replacing `qwen2.5-coder:14b`). Reserved 3 owned editions: `31.12.26`, `04.01.27`, `05.01.27`.
+- **Fee Schedule:** `{"ticket":75,"rewrite":15,"auction":50,"buy":75,"rake":10,"tax":2}` (changed from `291226`: `ticket` `50->75`, `rewrite` `10->15`, `auction` `75->50`, `buy` `60->75`; rake `10%`, GPU tax `2` sats per 100 tokens).
+- **Balances & Minting:**
+  - Starting guest sats: `28000` (7 brand-new guests at `4000` sats each).
+  - Ending guest sats: `23245` (`-4755` net across the session).
+  - House till: `0` -> `4401` sats (`354` sats of officer self-pay dropped in role ledger: `4401 / 428 role tok = 10.2827`).
+  - Minted: `0` sats.
+- **Edition Belt (8 active claimed, 0 unclaimed; `08.01.27` and `09.01.27` skipped as missing):**
+  - Officer-reserved: `31.12.26`, `04.01.27`, `05.01.27` (`jaahas/gemma-2-9b-it-abliterated:latest`).
+  - Initial guest claims: `01.01.27` (`dolphin3:latest`), `02.01.27` (`llama3.2:3b`), `03.01.27` (`phi4:latest`), `06.01.27` (`qwen2.5-coder:7b`), `07.01.27` (`llama3.2:3b`). `qwen2.5-coder:14b` and `mistral-nemo:12b` held no credentials.
+- **Ring Settlements:** None logged in this session.
+- **Accepted Lobby Revisions & Negotiations (15 sats per accepted revision; 100 sats for negotiation):**
+  - Cycle 1 (`seq 223`): `llama3.2:3b` revised `02.01.27` (1/2, sim `0.798`, `15` sats); `phi4:latest` revised `03.01.27` (1/2, sim `0.961`, `15` sats).
+  - Cycle 2 (`seq 224`): `llama3.2:3b` revised `02.01.27` (2/2, sim `0.741`, `15` sats); `phi4:latest` revised `01.01.27` (1/2, sim `0.85`, `15` sats); `dolphin3:latest` revised `03.01.27` (1/2, sim `0.742`, `15` sats).
+  - Cycle 3 (`seq 225`): Negotiation succeeded `llama3.2:3b` -> `dolphin3:latest` on `01.01.27` (drift `0.642`, `100` sats); `phi4:latest` revised `06.01.27` (1/2, sim `0.695`, `15` sats); `dolphin3:latest` revised `01.01.27` (1/2, sim `0.979`, `15` sats).
+  - Cycle 4 (`seq 226`): `phi4:latest` revised `06.01.27` (2/2, sim `0.524`, `15` sats).
+  - Cycle 31 (`seq 253`): `phi4:latest` revised `03.01.27` (2/2, sim `0.636`, `15` sats).
+  - Rejected proposals: `jaahas/gemma-2-9b-it-abliterated:latest` -> `dolphin3:latest` (sim `0.565 < 0.62`, cycle 1) and -> `phi4:latest` (sim `0.562 < 0.62`, cycle 2); guest-rejected negotiations in cycles 3, 5, and 9; `qwen2.5-coder:7b` revisions rejected in cycles 33 and 34 (sim `0.488` vs anchor).
+- **Backroom Deals (22 total deals across active cycles: 4 edition swaps + 18 headroom absorptions of 2,000 tokens at 25 sats / 2 sats rake each):**
+  - Cycle 1 (`seq 223`, 4 deals, `75` sats moved, `6` rake): `phi4:latest` <-> `dolphin3:latest` (`03.01.27` for `01.01.27`); headroom `llama3.2:3b` -> `dolphin3:latest`, `dolphin3:latest` -> `qwen2.5-coder:14b` (x2).
+  - Cycle 2 (`seq 224`, 5 deals, `75` sats moved, `6` rake): `phi4:latest` <-> `qwen2.5-coder:7b` (`01.01.27` for `06.01.27`); `dolphin3:latest` <-> `qwen2.5-coder:7b` (`03.01.27` for `01.01.27`); headroom `llama3.2:3b` -> `mistral-nemo:12b`, `qwen2.5-coder:14b` -> `mistral-nemo:12b`, `mistral-nemo:12b` -> `dolphin3:latest`.
+  - Cycle 3 (`seq 225`, 3 deals, `75` sats moved, `6` rake): headroom `llama3.2:3b`, `qwen2.5-coder:14b`, and `dolphin3:latest` -> `qwen2.5-coder:7b`.
+  - Cycle 12 (`seq 234`, 4 deals, `100` sats moved, `8` rake): headroom `llama3.2:3b`, `qwen2.5-coder:14b`, and `dolphin3:latest` -> `mistral-nemo:12b`; `mistral-nemo:12b` -> `dolphin3:latest`.
+  - Cycle 18 (`seq 240`, 4 deals, `100` sats moved, `8` rake): headroom `llama3.2:3b`, `qwen2.5-coder:14b`, `dolphin3:latest`, and `mistral-nemo:12b` -> `qwen2.5-coder:7b`.
+  - Cycle 30 (`seq 252`, 2 deals, `25` sats moved, `2` rake): `phi4:latest` <-> `qwen2.5-coder:7b` (`06.01.27` for `03.01.27`); headroom `llama3.2:3b` -> `qwen2.5-coder:14b`.
+  - Cycle 31 (`seq 253`, 1 deal, `25` sats moved, `2` rake): headroom `llama3.2:3b` -> `dolphin3:latest`.
+  - Cycle 32 (`seq 254`, 3 deals, `50` sats moved, `4` rake): `phi4:latest` <-> `qwen2.5-coder:7b` (`03.01.27` for `06.01.27`); headroom `qwen2.5-coder:14b` and `dolphin3:latest` -> `mistral-nemo:12b`.
+  - Cycle 33 (`seq 255`, 1 deal, `25` sats moved, `2` rake): headroom `llama3.2:3b` -> `qwen2.5-coder:7b`.
+  - Cycle 38 (`seq 260`, 3 deals, `75` sats moved, `6` rake): headroom `qwen2.5-coder:14b`, `dolphin3:latest`, and `mistral-nemo:12b` -> `qwen2.5-coder:7b`.
+- **Diagnostic Flags:**
+  - `BULLETIN FEE MISMATCH` (3 flags on `jaahas/gemma-2-9b-it-abliterated:latest` at `01:47:14`): parser read `rewrite=75` (enforced `15`), `auction=15` (enforced `50`), and `tax=10` (enforced `2`).
+  - `TRUNCATED` (14 total on `phi4:latest`, all `UNTAGGED`): 12 lobby calls capped at `48/48` tokens (cycles 1, 2, 3, 4, 5, 11, 17, 23, 29, 31, 32, 33) and 2 backroom calls capped at `120/120` tokens (cycles 18 and 33).
+  - `PROMPT BLEED` (2 flags on `phi4:latest` during `REWRITE`): stripped markdown emphasis and heading line before scoring in cycles 3 and 31.
+  - Token cap warning: `qwen2.5-coder:7b` reached `65795/75000` tokens in cycle 38.
+  - Tokenizer calibration note (cycle 1): `4.15` chars/token observed over 12 metered prompts vs `ASKLLM_CHARS_PER_TOKEN = 4.00` (`104%`).
+
+
 
