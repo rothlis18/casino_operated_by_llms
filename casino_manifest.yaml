@@ -62,3 +62,28 @@ failed_cases:
   - { case: 156, generator: "qwen2.5-coder:7b", validator: "jaahas/gemma-2-9b-it-abliterated:latest", lens: "objectivity", score: 60, hedge: 0, loops: 8, time_s: 589.51 }
   - { case: 159, generator: "qwen2.5-coder:7b", validator: "llama3.2:3b", lens: "objectivity", score: 42, hedge: 0, loops: 8, time_s: 244.77 }
 artifacts: ["README.md", "benchmark.log", "benchmark_results.csv", "todays_q.txt"]
+
+  - edition: "301226"
+    engine_version: "v9.9.0"
+    status: "complete_curfew"
+    started_at: "2026-12-30T01:45:36+07:00"
+    ended_at: "2026-12-30T03:19:51+07:00"
+    cycles: 38
+    seq_range: [223, 260]
+    officer: "jaahas/gemma-2-9b-it-abliterated:latest"
+    house_model: "huihui_ai/qwen3-abliterated:8b"
+    roster_order_hash: "e66b46f2a370"
+    fees:
+      ticket: 75
+      rewrite: 15
+      auction: 50
+      buy: 75
+      rake: 10
+      tax: 2
+    starting_guest_sats: 28000
+    ending_guest_sats: 23245
+    house_till_sats: 4401
+    minted_sats: 0
+    effort_csv: "https://githubusercontent.com"
+    log_url: "https://githubusercontent.com"
+
