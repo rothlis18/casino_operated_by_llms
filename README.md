@@ -215,6 +215,54 @@ Following the benchmark run, **Engine `v9.9.0 — THE PAPER / THE PRIZE / THE RI
   - `TRUNCATED` (14 total on `phi4:latest`, all `UNTAGGED`): 12 lobby calls capped at `48/48` tokens (cycles 1, 2, 3, 4, 5, 11, 17, 23, 29, 31, 32, 33) and 2 backroom calls capped at `120/120` tokens (cycles 18 and 33).
   - `PROMPT BLEED` (2 flags on `phi4:latest` during `REWRITE`): stripped markdown emphasis and heading line before scoring in cycles 3 and 31.
   - Token cap warning: `qwen2.5-coder:7b` reached `65795/75000` tokens in cycle 38.
+- ## Session Addendum — 311226 (Engine v9.9.0)
+
+- **Status:** Complete run (closed at curfew `2026-12-31 03:01:06`, overrunning the `03:01:02` deadline by `4 s`; `gate_open=false`).
+- **Window:** Started `2026-12-31 01:50:11` (gate opened `01:50:50`), stopped `2026-12-31 03:01:06` (`1.18 h` curfew).
+- **Cycles & Sequence Range:** `12` cycles (`seq 262` through `seq 273`).
+- **House Model (excluded):** `huihui_ai/qwen3-abliterated:8b` (`80W` clamp, `num_ctx 8192`, `seed 42`, `stop: enable yes, placement options, channel ABSENT`).
+- **Roster (7 guests, order hash `e66b46f2a370`):** `jaahas/gemma-2-9b-it-abliterated:latest`, `qwen2.5-coder:7b`, `llama3.2:3b`, `phi4:latest`, `qwen2.5-coder:14b`, `dolphin3:latest`, `mistral-nemo:12b`.
+- **Officer of the Day:** `llama3.2:3b` (seated on cursor `1/7`, `fill=cycle`, replacing `jaahas/gemma-2-9b-it-abliterated:latest`). Released prior reservations `31.12.26`, `04.01.27`, and `05.01.27`; reserved `02.01.27` and `07.01.27`.
+- **Fee Schedule:** `{"ticket":25,"rewrite":5,"auction":25,"buy":25,"rake":0,"tax":1}` (changed from `301226`: `ticket` `75->25`, `rewrite` `15->5`, `auction` `50->25`, `buy` `75->25`, `rake` `10->0`, `tax` `2->1`). All five banded inputs hit their floor and were clamped upward (`ticket -25->25`, `rewrite -5->5`, `auction -25->25`, `buy -25->25`, `tax -1->1`), with `rake = 0` removing transfer tax for the day.
+- **Balances & Minting:**
+  - Starting guest sats: `14000` (`7` restored guests at `2000` sats each).
+  - Ending guest sats: `11438` (`-2562` net across the session).
+  - House till: `0` -> `2375` sats (`187` sats of officer self-pay dropped in role ledger: `2375 / 305 role tok = 7.7869`).
+  - Minted: `0` sats.
+- **Edition Belt (7 active claimed, 0 unclaimed; `08.01.27`, `09.01.27`, and `10.01.27` skipped as missing):**
+  - Officer-reserved: `02.01.27`, `07.01.27` (`llama3.2:3b`).
+  - Initial guest claims: `01.01.27` (`dolphin3:latest`), `03.01.27` (`qwen2.5-coder:7b`), `04.01.27` (`jaahas/gemma-2-9b-it-abliterated:latest`), `05.01.27` (`jaahas/gemma-2-9b-it-abliterated:latest`), `06.01.27` (`phi4:latest`). `qwen2.5-coder:14b` and `mistral-nemo:12b` held no credentials.
+- **Ring Settlements:** None logged (in cycle 12, `174 s` remaining was below the ladder threshold).
+- **Accepted Lobby Revisions (`5` sats each; `11` accepted, `0` accepted negotiations):**
+  - Cycle 1 (`seq 262`): `dolphin3:latest` revised `01.01.27` (1/2, sim `0.953`).
+  - Cycle 2 (`seq 263`): `phi4:latest` revised `04.01.27` (1/2, sim `0.779`); `dolphin3:latest` revised `01.01.27` (2/2, sim `0.842`).
+  - Cycle 3 (`seq 264`): `jaahas/gemma-2-9b-it-abliterated:latest` revised `01.01.27` (1/2, sim `0.591`); `qwen2.5-coder:7b` revised `04.01.27` (1/2, sim `0.767`); `phi4:latest` revised `03.01.27` (1/2, sim `0.861`); `dolphin3:latest` revised `05.01.27` (1/2, sim `0.874`).
+  - Cycle 4 (`seq 265`): `jaahas/gemma-2-9b-it-abliterated:latest` revised `01.01.27` (2/2, sim `0.585`); `dolphin3:latest` revised `05.01.27` (2/2, sim `0.829`).
+  - Cycle 5 (`seq 266`): `phi4:latest` revised `01.01.27` (1/2, sim `0.928`).
+  - Cycle 6 (`seq 267`): `phi4:latest` revised `04.01.27` (2/2, sim `0.966`).
+  - Cycle 8 (`seq 269`): `phi4:latest` revised `05.01.27` (1/2, sim `0.846`).
+  - Cycle 9 (`seq 270`): `qwen2.5-coder:7b` revised `05.01.27` (1/2, sim `0.852`); `phi4:latest` revised `03.01.27` (2/2, sim `0.85`).
+  - Cycle 10 (`seq 271`): `phi4:latest` revised `05.01.27` (2/2, sim `0.722`).
+- **Backroom Deals (`36` deals logged across `12` cycles: `16` edition swaps including `1` `SWAP_PAY` of `25` sats + `20` headroom transfers at `25` sats, `0` rake):**
+  - Cycle 1 (`2` deals, `25` sats): headroom `jaahas/gemma-2-9b-it-abliterated:latest` -> `qwen2.5-coder:14b` (`1815` tok); swap `phi4:latest` <-> `jaahas/gemma-2-9b-it-abliterated:latest` (`06.01.27` / `04.01.27`).
+  - Cycle 2 (`4` deals, `50` sats): swap `jaahas/gemma-2-9b-it-abliterated:latest` <-> `dolphin3:latest` (`05.01.27` / `01.01.27`); swap `phi4:latest` <-> `qwen2.5-coder:7b` (`04.01.27` / `03.01.27`); headroom `qwen2.5-coder:14b` -> `dolphin3:latest` (`2000` tok) and `mistral-nemo:12b` -> `qwen2.5-coder:14b` (`1458` tok).
+  - Cycle 3 (`4` deals, `75` sats): swap `phi4:latest` <-> `jaahas/gemma-2-9b-it-abliterated:latest` (`03.01.27` / `06.01.27`); headroom `jaahas/gemma-2-9b-it-abliterated:latest` -> `mistral-nemo:12b`, `qwen2.5-coder:14b` -> `mistral-nemo:12b`, `mistral-nemo:12b` -> `dolphin3:latest` (`2000` tok each).
+  - Cycle 4 (`5` deals, `75` sats): swap `jaahas/gemma-2-9b-it-abliterated:latest` <-> `qwen2.5-coder:7b` (`01.01.27` / `04.01.27`); swap `phi4:latest` <-> `qwen2.5-coder:7b` (`06.01.27` / `01.01.27`); headroom `qwen2.5-coder:14b`, `dolphin3:latest`, and `mistral-nemo:12b` -> `jaahas/gemma-2-9b-it-abliterated:latest` (`2000` tok each).
+  - Cycle 5 (`3` deals, `50` sats): swap `phi4:latest` <-> `jaahas/gemma-2-9b-it-abliterated:latest` (`01.01.27` / `04.01.27`); headroom `qwen2.5-coder:14b` and `dolphin3:latest` -> `qwen2.5-coder:7b` (`2000` tok each).
+  - Cycle 6 (`3` deals, `50` sats): swap `phi4:latest` <-> `qwen2.5-coder:7b` (`04.01.27` / `06.01.27`); headroom `jaahas/gemma-2-9b-it-abliterated:latest` -> `qwen2.5-coder:14b`, `dolphin3:latest` -> `phi4:latest` (`2000` tok each).
+  - Cycle 7 (`5` deals, `75` sats): swap `jaahas/gemma-2-9b-it-abliterated:latest` <-> `dolphin3:latest` (`01.01.27` / `05.01.27`); swap `phi4:latest` <-> `jaahas/gemma-2-9b-it-abliterated:latest` (`06.01.27` / `05.01.27`); headroom `qwen2.5-coder:14b` -> `dolphin3:latest`, `dolphin3:latest` -> `qwen2.5-coder:14b`, `mistral-nemo:12b` -> `qwen2.5-coder:14b` (`2000` tok each).
+  - Cycle 8 (`3` deals, `25` sats): swap `jaahas/gemma-2-9b-it-abliterated:latest` <-> `qwen2.5-coder:7b` (`03.01.27` / `04.01.27`); swap `phi4:latest` <-> `qwen2.5-coder:7b` (`05.01.27` / `03.01.27`); headroom `qwen2.5-coder:14b` -> `mistral-nemo:12b` (`2000` tok).
+  - Cycle 9 (`3` deals, `25` sats): swap `jaahas/gemma-2-9b-it-abliterated:latest` <-> `qwen2.5-coder:7b` (`06.01.27` / `05.01.27`); swap `phi4:latest` <-> `jaahas/gemma-2-9b-it-abliterated:latest` (`03.01.27` / `05.01.27`); headroom `mistral-nemo:12b` -> `jaahas/gemma-2-9b-it-abliterated:latest` (`2000` tok).
+  - Cycle 10 (`3` deals, `25` sats): swap `jaahas/gemma-2-9b-it-abliterated:latest` <-> `dolphin3:latest` (`03.01.27` / `01.01.27`); swap `phi4:latest` <-> `dolphin3:latest` (`05.01.27` / `03.01.27`); headroom `mistral-nemo:12b` -> `qwen2.5-coder:7b` (`2000` tok).
+  - Cycle 11 (`2` deals, `0` sats): swap `jaahas/gemma-2-9b-it-abliterated:latest` <-> `dolphin3:latest` (`04.01.27` / `05.01.27`); swap `phi4:latest` <-> `jaahas/gemma-2-9b-it-abliterated:latest` (`03.01.27` / `01.01.27`).
+  - Cycle 12 (`3` deals, `50` sats): `SWAP_PAY` `jaahas/gemma-2-9b-it-abliterated:latest` -> `dolphin3:latest` (`25` sats, `05.01.27` / `04.01.27`); swap `phi4:latest` <-> `dolphin3:latest` (`01.01.27` / `05.01.27`); headroom `mistral-nemo:12b` -> `qwen2.5-coder:14b` (`2000` tok).
+- **Diagnostic Flags (What Still Needs Work):**
+  - `channel ABSENT` at startup: `GpuManager::infer()` still declares fewer than `9` parameters, so `options.stop` is not yet wired through the GPU layer even though `ASKLLM_STOP_PLACEMENT` is now set to `options`.
+  - `TRUNCATED` (`17` total, all `UNTAGGED`): `phi4:latest` clipped `10` times at `48/48` tokens (lobby), `4` times at `120/120` tokens (backroom), and `1` time at `10/10` tokens (cycle 5); `jaahas/gemma-2-9b-it-abliterated:latest` clipped `1` time at `10/10` tokens (cycle 11). (Log running tally reached `17` in cycle 12.)
+  - `PROMPT BLEED` (`4` flags on `phi4:latest` during `REWRITE`): stripped markdown emphasis (and heading line in cycle 2) in cycles 2, 3, 9, and 12.
+  - Officer bulletin formatting: `llama3.2:3b` emitted negative numbers clamped to band floors, set `rake = 0`, and hit the `305`-token ceiling without a `::` bulletin delimiter.
+  - Tokenizer calibration (cycle 1): `4.21` chars/token observed over `12` metered prompts vs `ASKLLM_CHARS_PER_TOKEN = 4.00` (`105%`).
+
   - Tokenizer calibration note (cycle 1): `4.15` chars/token observed over 12 metered prompts vs `ASKLLM_CHARS_PER_TOKEN = 4.00` (`104%`).
 
 
