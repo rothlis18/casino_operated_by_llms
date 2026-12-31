@@ -87,3 +87,28 @@ artifacts: ["README.md", "benchmark.log", "benchmark_results.csv", "todays_q.txt
     effort_csv: "https://githubusercontent.com"
     log_url: "https://githubusercontent.com"
 
+      - edition: "311226"
+    engine_version: "v9.9.0"
+    status: "complete_curfew"
+    started_at: "2026-12-31T01:50:11+07:00"
+    ended_at: "2026-12-31T03:01:06+07:00"
+    cycles: 12
+    seq_range: [262, 273]
+    officer: "llama3.2:3b"
+    house_model: "huihui_ai/qwen3-abliterated:8b"
+    roster_order_hash: "e66b46f2a370"
+    fees:
+      ticket: 25
+      rewrite: 5
+      auction: 25
+      buy: 25
+      rake: 0
+      tax: 1
+    starting_guest_sats: 14000
+    ending_guest_sats: 11438
+    house_till_sats: 2375
+    minted_sats: 0
+    effort_csv: "https://githubusercontent.com"
+    log_url: "https://githubusercontent.com"
+
+
