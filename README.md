@@ -263,6 +263,55 @@ Following the benchmark run, **Engine `v9.9.0 — THE PAPER / THE PRIZE / THE RI
   - Officer bulletin formatting: `llama3.2:3b` emitted negative numbers clamped to band floors, set `rake = 0`, and hit the `305`-token ceiling without a `::` bulletin delimiter.
   - Tokenizer calibration (cycle 1): `4.21` chars/token observed over `12` metered prompts vs `ASKLLM_CHARS_PER_TOKEN = 4.00` (`105%`).
 
+# Casino Engine Run — `020127` (`v9.9.0`)
+
+Full session transcript for day token `020127` (`2027-01-02`, `01:27:19` to `02:41:10`, overrunning the `02:41:08` curfew by `2 s`) [0.1.9]. All `13` croupier cycles (`seq 276`–`288`) completed with zero crashes and exact sats conservation (`minted 0`) [0.1.9].
+
+## Run Summary
+
+| Metric | Value |
+| --- | --- |
+| Engine version | `v9.9.0 — THE PAPER / THE PRIZE / THE RING` [0.1.9] |
+| Day token | `020127` (`seq 276`–`288`, `13` cycles) [0.1.9] |
+| Officer of the day | `dolphin3:latest` (cursor `3/8`, `fill=cycle`) [0.1.9] |
+| Officer fee schedule | `{"ticket":25,"rewrite":5,"auction":25,"buy":25,"rake":0,"tax":1}` [0.1.9] |
+| Opening guest sats | `16000` (`8` restored guests × `2000` sats) [0.1.9] |
+| Closing guest sats | `13193` [0.1.9] |
+| House till | `2807` sats (`minted 0`) [0.1.9] |
+| Role ledger ratio | `2807 sats / 416 role tok = 6.7476` [0.1.9] |
+
+## Roster (`num_ctx 8192`, `seed 42`)
+
+Order hash `931e5d21215d` as returned by `/api/tags` [0.1.9]:
+
+- `jaahas/gemma-2-9b-it-abliterated:latest` [0.1.9]
+- `huihui_ai/qwen3-abliterated:8b` [0.1.9]
+- `qwen2.5-coder:7b` [0.1.9]
+- `llama3.2:3b` [0.1.9]
+- `phi4:latest` [0.1.9]
+- `qwen2.5-coder:14b` [0.1.9]
+- `dolphin3:latest` (Officer — excluded from bidding and backroom trading) [0.1.9]
+- `mistral-nemo:12b` [0.1.9]
+
+## Market & Ring Highlights
+
+- **Door sale (`DOORMAN_PITCH`).** Edition `11.01.27` sold to `mistral-nemo:12b` for `50` sats (default pre-bulletin rate, custom question accepted) [0.1.9]. Both `huihui_ai/qwen3-abliterated:8b` (`512`-token truncation, empty answer) and `qwen2.5-coder:14b` declined and stayed excluded from the editor's office [0.1.9].
+- **Challenge Ring (`RING-020127-1`).** Opened in Cycle 3 (`seq 278`) by `qwen2.5-coder:7b` against `phi4:latest` for edition `03.01.27` (`25` sats entry fee) [0.1.9]. Climbed all 6 rungs (`25/50/100/200/400/800`) and settled in Cycle 6 (`seq 281`), transferring `03.01.27` to `qwen2.5-coder:7b` for `800` sats (`house rake 0`) [0.1.9].
+- **Revisions and backroom clearing.** Backroom deals cleared across active cycles (`5` deals in Cycle 1, `3` in Cycle 2, `2` in Cycle 3, `1` in Cycle 6, `5` in Cycle 7, `2` in Cycle 8, `4` in Cycle 9, `1` in Cycle 10, `2` in Cycle 11, `2` in Cycle 12, and `4` in Cycle 13), combining `SWAP_EDITION` trades and `BACKROOM HEADROOM` transfers (`1133`–`2000` tokens at `25` sats) [0.1.9].
+
+## Observed Diagnostic Notes
+
+- **Leading-newline stop collision.** With `stop: ["\n"]` enabled in `options`, `huihui_ai/qwen3-abliterated:8b` emitted empty `2`-token replies on `BACKROOM_CONSENT` and hit the `10`-token `finish_reason=length` ceiling on `BACKROOM_CONSENT_FIX` `13` times (`14` total truncations counting `DOORMAN_PITCH`), causing each consent prompt to fall back to `NO` [0.1.9].
+- **Band-edge officer schedule.** `dolphin3:latest` placed all six fee levers on their lower bounds (`rake = 0`), leaving ring and backroom transfers untaxed while its prose bulletin contradicted its JSON values [0.1.9].
+- **Ring rung truncation.** `phi4:latest` hit the `10`-token `RING_RUNG` ceiling on rungs `3`, `5`, and `6` before the House closed `RING-020127-1` at `800` sats [0.1.9].
+- **Roster and slot observations.** Boot ingestion recorded `phi4:latest=4` claimed editions across the `10`-edition belt, and `huihui_ai/qwen3-abliterated:8b` remained in the discovered `8`-model bidder list [0.1.9].
+
+## Artifacts
+
+- `020127` daemon transcript (console log) [0.1.9]
+- `daily_reports/020127_effort.csv` (`8` rows appended at curfew) [0.1.9]
+
+
   - Tokenizer calibration note (cycle 1): `4.15` chars/token observed over 12 metered prompts vs `ASKLLM_CHARS_PER_TOKEN = 4.00` (`104%`).
 
 
