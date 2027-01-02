@@ -56,3 +56,52 @@ casino_sessions:
       bulletin_false_mismatches: 4
       negotiation_prewake_rejections: 3
       prompt_bleed_warnings: 1
+
+      ---
+run_type: casino
+day_token: "020127"
+date: "2027-01-02"
+engine_version: "v9.9.0"
+seq_range: "276-288"
+cycles_completed: 13
+start_time: "2027-01-02 01:27:19"
+curfew_target: "2027-01-02 02:41:08"
+stop_time: "2027-01-02 02:41:10"
+officer: "dolphin3:latest"
+officer_cursor: "3/8"
+officer_role_tokens: 416
+officer_fee_schedule:
+  ticket: 25
+  rewrite: 5
+  auction: 25
+  buy: 25
+  rake: 0
+  tax: 1
+roster_order_hash: "931e5d21215d"
+roster_count: 8
+num_ctx: 8192
+seed: 42
+stop_sequences:
+  - "\n"
+opening_guest_sats: 16000
+closing_guest_sats: 13193
+house_till_sats: 2807
+minted_sats: 0
+role_ledger_ratio: 6.7476
+door_sales: 1
+ring_settled: 1
+ring_settlement_sats: 800
+truncations_total: 14
+stop_choked_replies: 1
+effort_csv_rows: 8
+roster:
+  - "jaahas/gemma-2-9b-it-abliterated:latest"
+  - "huihui_ai/qwen3-abliterated:8b"
+  - "qwen2.5-coder:7b"
+  - "llama3.2:3b"
+  - "phi4:latest"
+  - "qwen2.5-coder:14b"
+  - "dolphin3:latest"
+  - "mistral-nemo:12b"
+---
+
